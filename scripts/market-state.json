@@ -1,24 +1,24 @@
 {
-  "fetchedAt": 1795964137736,
+  "fetchedAt": 1795964244843,
   "btcRiskScore": 39,
   "btcRiskBand": "MODERATE",
   "btcRiskAction": "buy",
-  "marketRegime": "NEUTRAL",
+  "marketRegime": "RISK_OFF",
   "breadth": {
-    "score": 50,
-    "bullCount": 10,
+    "score": 35,
+    "bullCount": 7,
     "total": 20
   },
   "breadthMomentum": {
-    "delta": 20,
-    "trend": "ACCELERATING"
+    "delta": -15,
+    "trend": "FADING"
   },
   "buyStatus": {
-    "status": "OPEN",
-    "canBuyNormally": true,
-    "reason": null,
+    "status": "CONDITIONAL",
+    "canBuyNormally": false,
+    "reason": "Breadth 35% < required 45%",
     "btcRiskGate": "PASS",
-    "breadthGate": "PASS"
+    "breadthGate": "FAIL"
   },
   "config": {
     "BUY_MIN_BREADTH": "45",
@@ -32,14 +32,6 @@
   "symbols": {
     "AAVEUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 92.53,
-          "whale": 47,
-          "fr": -0.00423762106151,
-          "cvd": "up",
-          "conv": -3
-        },
         {
           "t": 1795963636196,
           "price": 92.51,
@@ -63,36 +55,36 @@
           "fr": -0.00356502522123,
           "cvd": "up",
           "conv": -2
+        },
+        {
+          "t": 1795964244843,
+          "price": 92.31,
+          "whale": 45,
+          "fr": -0.0038976228758199997,
+          "cvd": "down",
+          "conv": -3
         }
       ],
-      "momentumSlope": -0.0151,
+      "momentumSlope": -0.0346,
       "momentumTrend": "FLAT",
       "cvdMomentum": {
         "streak": 1,
-        "trend": "ACCELERATING"
+        "trend": "FADING"
       },
       "oiMomentum": {
-        "momentum": 0.00022,
+        "momentum": 0.00016,
         "trend": "ACCELERATING",
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": 15,
+        "delta": -9,
         "trend": "ACCELERATING"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "APTUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 0.3778,
-          "whale": 70,
-          "fr": 0.0060002151104,
-          "cvd": "up",
-          "conv": 1
-        },
         {
           "t": 1795963636196,
           "price": 0.3772,
@@ -116,36 +108,36 @@
           "fr": 0.00486291472518,
           "cvd": "up",
           "conv": 0
+        },
+        {
+          "t": 1795964244843,
+          "price": 0.3765,
+          "whale": 77,
+          "fr": 0.00451054281529,
+          "cvd": "up",
+          "conv": 0
         }
       ],
-      "momentumSlope": -0.0663,
-      "momentumTrend": "FADING",
+      "momentumSlope": -0.0478,
+      "momentumTrend": "FLAT",
       "cvdMomentum": {
         "streak": 4,
         "trend": "ACCELERATING"
       },
       "oiMomentum": {
-        "momentum": -0.00041,
+        "momentum": -0.00039,
         "trend": "FADING",
         "proxy": true
       },
       "whaleMomentum": {
         "delta": 0,
-        "trend": "FLAT"
+        "trend": "FADING"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "AVAXUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 6.508,
-          "whale": 100,
-          "fr": -0.01211250764105,
-          "cvd": "up",
-          "conv": 3
-        },
         {
           "t": 1795963636196,
           "price": 6.501,
@@ -169,16 +161,24 @@
           "fr": -0.012211572096230002,
           "cvd": "up",
           "conv": 1
+        },
+        {
+          "t": 1795964244843,
+          "price": 6.48,
+          "whale": 100,
+          "fr": -0.012521197982480001,
+          "cvd": "up",
+          "conv": 3
         }
       ],
-      "momentumSlope": -0.0924,
+      "momentumSlope": -0.0801,
       "momentumTrend": "FADING",
       "cvdMomentum": {
         "streak": 4,
         "trend": "ACCELERATING"
       },
       "oiMomentum": {
-        "momentum": -0.00006,
+        "momentum": -0.00009,
         "trend": "FLAT",
         "proxy": true
       },
@@ -187,18 +187,10 @@
         "trend": "FLAT"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "BTCUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 60027.67,
-          "whale": 77,
-          "fr": 0.00457460323646,
-          "cvd": "up",
-          "conv": 6
-        },
         {
           "t": 1795963636196,
           "price": 60011.3,
@@ -222,9 +214,17 @@
           "fr": 0.00478256109596,
           "cvd": "up",
           "conv": 2
+        },
+        {
+          "t": 1795964244843,
+          "price": 59928.04,
+          "whale": 47,
+          "fr": 0.00476364204361,
+          "cvd": "up",
+          "conv": 2
         }
       ],
-      "momentumSlope": -0.0301,
+      "momentumSlope": -0.022,
       "momentumTrend": "FLAT",
       "cvdMomentum": {
         "streak": 4,
@@ -236,22 +236,14 @@
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": -30,
-        "trend": "FADING"
+        "delta": 0,
+        "trend": "FLAT"
       },
-      "setupPersistence": 5,
-      "updatedAt": 1795964137736
+      "setupPersistence": 6,
+      "updatedAt": 1795964244843
     },
     "DOGEUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 0.0579,
-          "whale": 80,
-          "fr": -0.0006742746262999999,
-          "cvd": "up",
-          "conv": 2
-        },
         {
           "t": 1795963636196,
           "price": 0.05788,
@@ -275,36 +267,36 @@
           "fr": -0.00049088308279,
           "cvd": "up",
           "conv": 2
+        },
+        {
+          "t": 1795964244843,
+          "price": 0.05773,
+          "whale": 80,
+          "fr": -0.00055849535155,
+          "cvd": "up",
+          "conv": 4
         }
       ],
-      "momentumSlope": -0.0761,
+      "momentumSlope": -0.0537,
       "momentumTrend": "FADING",
       "cvdMomentum": {
         "streak": 4,
         "trend": "ACCELERATING"
       },
       "oiMomentum": {
-        "momentum": 0.00005,
+        "momentum": -0.00003,
         "trend": "FLAT",
         "proxy": true
       },
       "whaleMomentum": {
         "delta": 0,
-        "trend": "FADING"
+        "trend": "ACCELERATING"
       },
-      "setupPersistence": 26,
-      "updatedAt": 1795964137736
+      "setupPersistence": 27,
+      "updatedAt": 1795964244843
     },
     "ETHUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 1662.24,
-          "whale": 77,
-          "fr": 0.00149314746164,
-          "cvd": "up",
-          "conv": 0
-        },
         {
           "t": 1795963636196,
           "price": 1662.37,
@@ -328,36 +320,36 @@
           "fr": 0.0018073487645799999,
           "cvd": "up",
           "conv": 2
+        },
+        {
+          "t": 1795964244843,
+          "price": 1657.41,
+          "whale": 47,
+          "fr": 0.00188800937194,
+          "cvd": "up",
+          "conv": -3
         }
       ],
-      "momentumSlope": -0.0664,
+      "momentumSlope": -0.0778,
       "momentumTrend": "FADING",
       "cvdMomentum": {
         "streak": 4,
         "trend": "ACCELERATING"
       },
       "oiMomentum": {
-        "momentum": 0.0001,
-        "trend": "FLAT",
+        "momentum": 0.00013,
+        "trend": "ACCELERATING",
         "proxy": true
       },
       "whaleMomentum": {
         "delta": 0,
-        "trend": "ACCELERATING"
+        "trend": "FLAT"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "FETUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 0.1229,
-          "whale": 77,
-          "fr": 0.005,
-          "cvd": "up",
-          "conv": 7
-        },
         {
           "t": 1795963636196,
           "price": 0.1226,
@@ -381,9 +373,17 @@
           "fr": 0.005,
           "cvd": "up",
           "conv": 6
+        },
+        {
+          "t": 1795964244843,
+          "price": 0.1237,
+          "whale": 78,
+          "fr": 0.005,
+          "cvd": "up",
+          "conv": 4
         }
       ],
-      "momentumSlope": 0.2681,
+      "momentumSlope": 0.3488,
       "momentumTrend": "ACCELERATING",
       "cvdMomentum": {
         "streak": 4,
@@ -398,19 +398,11 @@
         "delta": 1,
         "trend": "ACCELERATING"
       },
-      "setupPersistence": 26,
-      "updatedAt": 1795964137736
+      "setupPersistence": 27,
+      "updatedAt": 1795964244843
     },
     "GALAUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 0.001352,
-          "whale": 70,
-          "fr": -0.006607613932270001,
-          "cvd": "up",
-          "conv": -2
-        },
         {
           "t": 1795963636196,
           "price": 0.00135,
@@ -434,36 +426,36 @@
           "fr": -0.00648206075112,
           "cvd": "up",
           "conv": -2
+        },
+        {
+          "t": 1795964244843,
+          "price": 0.001349,
+          "whale": 77,
+          "fr": -0.00659664541322,
+          "cvd": "up",
+          "conv": -1
         }
       ],
-      "momentumSlope": -0.0148,
+      "momentumSlope": -0.0222,
       "momentumTrend": "FLAT",
       "cvdMomentum": {
         "streak": 4,
         "trend": "ACCELERATING"
       },
       "oiMomentum": {
-        "momentum": 0.00002,
+        "momentum": 0.00004,
         "trend": "FLAT",
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": 0,
-        "trend": "FADING"
+        "delta": 7,
+        "trend": "ACCELERATING"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "IMXUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 0.0891,
-          "whale": 62,
-          "fr": -0.00291406598061,
-          "cvd": "up",
-          "conv": -4
-        },
         {
           "t": 1795963636196,
           "price": 0.089,
@@ -487,12 +479,20 @@
           "fr": -0.00164469984337,
           "cvd": "down",
           "conv": -6
+        },
+        {
+          "t": 1795964244843,
+          "price": 0.0888,
+          "whale": 30,
+          "fr": -0.00158729742714,
+          "cvd": "down",
+          "conv": -6
         }
       ],
-      "momentumSlope": -0.0449,
-      "momentumTrend": "FLAT",
+      "momentumSlope": -0.0562,
+      "momentumTrend": "FADING",
       "cvdMomentum": {
-        "streak": 3,
+        "streak": 4,
         "trend": "FADING"
       },
       "oiMomentum": {
@@ -501,22 +501,14 @@
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": -32,
-        "trend": "FADING"
+        "delta": 0,
+        "trend": "FLAT"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "LINKUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 9.329,
-          "whale": 37,
-          "fr": 0.00104390173894,
-          "cvd": "down",
-          "conv": 5
-        },
         {
           "t": 1795963636196,
           "price": 9.323,
@@ -540,36 +532,36 @@
           "fr": 0.00024074589634,
           "cvd": "down",
           "conv": 2
+        },
+        {
+          "t": 1795964244843,
+          "price": 9.265,
+          "whale": 63,
+          "fr": -0.00001975174723,
+          "cvd": "down",
+          "conv": 4
         }
       ],
-      "momentumSlope": -0.2118,
+      "momentumSlope": -0.1799,
       "momentumTrend": "FADING",
       "cvdMomentum": {
         "streak": 4,
         "trend": "FADING"
       },
       "oiMomentum": {
-        "momentum": -0.00031,
+        "momentum": -0.0003,
         "trend": "FADING",
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": 1,
+        "delta": 26,
         "trend": "ACCELERATING"
       },
-      "setupPersistence": 28,
-      "updatedAt": 1795964137736
+      "setupPersistence": 29,
+      "updatedAt": 1795964244843
     },
     "NEARUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 2.979,
-          "whale": 70,
-          "fr": 0.01,
-          "cvd": "up",
-          "conv": -1
-        },
         {
           "t": 1795963636196,
           "price": 2.974,
@@ -593,12 +585,20 @@
           "fr": 0.01,
           "cvd": "down",
           "conv": -5
+        },
+        {
+          "t": 1795964244843,
+          "price": 2.963,
+          "whale": 30,
+          "fr": 0.01,
+          "cvd": "down",
+          "conv": -7
         }
       ],
-      "momentumSlope": -0.1178,
+      "momentumSlope": -0.0977,
       "momentumTrend": "FADING",
       "cvdMomentum": {
-        "streak": 3,
+        "streak": 4,
         "trend": "FADING"
       },
       "oiMomentum": {
@@ -607,22 +607,14 @@
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": -40,
-        "trend": "FADING"
+        "delta": 0,
+        "trend": "ACCELERATING"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "RENDERUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 1.326,
-          "whale": 70,
-          "fr": 0.005,
-          "cvd": "up",
-          "conv": -2
-        },
         {
           "t": 1795963636196,
           "price": 1.326,
@@ -646,9 +638,17 @@
           "fr": 0.005,
           "cvd": "up",
           "conv": -1
+        },
+        {
+          "t": 1795964244843,
+          "price": 1.325,
+          "whale": 77,
+          "fr": 0.005,
+          "cvd": "up",
+          "conv": -1
         }
       ],
-      "momentumSlope": 0.0377,
+      "momentumSlope": 0,
       "momentumTrend": "FLAT",
       "cvdMomentum": {
         "streak": 4,
@@ -660,22 +660,14 @@
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": 0,
-        "trend": "FADING"
+        "delta": 7,
+        "trend": "ACCELERATING"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "SOLUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 72.09,
-          "whale": 95,
-          "fr": -0.000040667544320000005,
-          "cvd": "up",
-          "conv": 6
-        },
         {
           "t": 1795963636196,
           "price": 72.03,
@@ -699,36 +691,36 @@
           "fr": 0.0001064281789,
           "cvd": "up",
           "conv": 2
+        },
+        {
+          "t": 1795964244843,
+          "price": 71.9,
+          "whale": 47,
+          "fr": 0.00006835756671,
+          "cvd": "up",
+          "conv": 0
         }
       ],
-      "momentumSlope": -0.05,
+      "momentumSlope": -0.0347,
       "momentumTrend": "FLAT",
       "cvdMomentum": {
         "streak": 4,
         "trend": "ACCELERATING"
       },
       "oiMomentum": {
-        "momentum": 0.00004,
+        "momentum": 0.00006,
         "trend": "FLAT",
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": -41,
+        "delta": -25,
         "trend": "FADING"
       },
-      "setupPersistence": 26,
-      "updatedAt": 1795964137736
+      "setupPersistence": 27,
+      "updatedAt": 1795964244843
     },
     "SUIUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 0.6629,
-          "whale": 54,
-          "fr": 0.00427698207275,
-          "cvd": "up",
-          "conv": 0
-        },
         {
           "t": 1795963636196,
           "price": 0.6625,
@@ -752,36 +744,36 @@
           "fr": 0.0044814265453100004,
           "cvd": "up",
           "conv": 1
+        },
+        {
+          "t": 1795964244843,
+          "price": 0.661,
+          "whale": 54,
+          "fr": 0.0045249286611,
+          "cvd": "up",
+          "conv": -2
         }
       ],
-      "momentumSlope": -0.0665,
-      "momentumTrend": "FADING",
+      "momentumSlope": -0.0499,
+      "momentumTrend": "FLAT",
       "cvdMomentum": {
         "streak": 4,
         "trend": "ACCELERATING"
       },
       "oiMomentum": {
-        "momentum": 0.00007,
+        "momentum": 0.00009,
         "trend": "FLAT",
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": 8,
+        "delta": 0,
         "trend": "ACCELERATING"
       },
-      "setupPersistence": 1,
-      "updatedAt": 1795964137736
+      "setupPersistence": 0,
+      "updatedAt": 1795964244843
     },
     "TAOUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 183.8,
-          "whale": 70,
-          "fr": 0.01,
-          "cvd": "up",
-          "conv": 1
-        },
         {
           "t": 1795963636196,
           "price": 183.6,
@@ -805,9 +797,17 @@
           "fr": 0.01,
           "cvd": "up",
           "conv": 0
+        },
+        {
+          "t": 1795964244843,
+          "price": 183.1,
+          "whale": 70,
+          "fr": 0.01,
+          "cvd": "up",
+          "conv": -1
         }
       ],
-      "momentumSlope": -0.0818,
+      "momentumSlope": -0.0546,
       "momentumTrend": "FADING",
       "cvdMomentum": {
         "streak": 4,
@@ -822,19 +822,11 @@
         "delta": 0,
         "trend": "FLAT"
       },
-      "setupPersistence": 1,
-      "updatedAt": 1795964137736
+      "setupPersistence": 0,
+      "updatedAt": 1795964244843
     },
     "UNIUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 4.732,
-          "whale": 70,
-          "fr": 0.00953445863951,
-          "cvd": "up",
-          "conv": 5
-        },
         {
           "t": 1795963636196,
           "price": 4.723,
@@ -858,36 +850,36 @@
           "fr": 0.00910099022651,
           "cvd": "up",
           "conv": 5
+        },
+        {
+          "t": 1795964244843,
+          "price": 4.706,
+          "whale": 62,
+          "fr": 0.00879860523459,
+          "cvd": "up",
+          "conv": -2
         }
       ],
-      "momentumSlope": -0.1399,
+      "momentumSlope": -0.0849,
       "momentumTrend": "FADING",
       "cvdMomentum": {
         "streak": 4,
         "trend": "ACCELERATING"
       },
       "oiMomentum": {
-        "momentum": -0.00018,
+        "momentum": -0.00016,
         "trend": "FADING",
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": 7,
-        "trend": "ACCELERATING"
+        "delta": -8,
+        "trend": "FADING"
       },
-      "setupPersistence": 1,
-      "updatedAt": 1795964137736
+      "setupPersistence": 0,
+      "updatedAt": 1795964244843
     },
     "XLMUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 0.1236,
-          "whale": 100,
-          "fr": -0.01687625640654,
-          "cvd": "up",
-          "conv": 0
-        },
         {
           "t": 1795963636196,
           "price": 0.1235,
@@ -911,36 +903,36 @@
           "fr": -0.01730460067951,
           "cvd": "down",
           "conv": 1
+        },
+        {
+          "t": 1795964244843,
+          "price": 0.1232,
+          "whale": 38,
+          "fr": -0.01753371958585,
+          "cvd": "down",
+          "conv": -3
         }
       ],
-      "momentumSlope": -0.0648,
+      "momentumSlope": -0.0649,
       "momentumTrend": "FADING",
       "cvdMomentum": {
-        "streak": 3,
+        "streak": 4,
         "trend": "FADING"
       },
       "oiMomentum": {
-        "momentum": -0.00017,
+        "momentum": -0.00013,
         "trend": "FADING",
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": -37,
+        "delta": -25,
         "trend": "FADING"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "XMRUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 422.52,
-          "whale": 7,
-          "fr": 4.84357700224125,
-          "cvd": "down",
-          "conv": -12
-        },
         {
           "t": 1795963636196,
           "price": 422.59,
@@ -964,9 +956,17 @@
           "fr": 4.84357700224125,
           "cvd": "down",
           "conv": -13
+        },
+        {
+          "t": 1795964244843,
+          "price": 419.96,
+          "whale": 5,
+          "fr": 4.84357700224125,
+          "cvd": "down",
+          "conv": -14
         }
       ],
-      "momentumSlope": -0.1728,
+      "momentumSlope": -0.2305,
       "momentumTrend": "FADING",
       "cvdMomentum": {
         "streak": 4,
@@ -978,22 +978,14 @@
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": 6,
+        "delta": -2,
         "trend": "ACCELERATING"
       },
       "setupPersistence": 0,
-      "updatedAt": 1795964137736
+      "updatedAt": 1795964244843
     },
     "XRPUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 0.9472,
-          "whale": 88,
-          "fr": -0.00272807697782,
-          "cvd": "up",
-          "conv": 3
-        },
         {
           "t": 1795963636196,
           "price": 0.9458,
@@ -1017,13 +1009,21 @@
           "fr": -0.00265567446372,
           "cvd": "up",
           "conv": 3
+        },
+        {
+          "t": 1795964244843,
+          "price": 0.9443,
+          "whale": 30,
+          "fr": -0.00268733169691,
+          "cvd": "down",
+          "conv": 1
         }
       ],
-      "momentumSlope": -0.0698,
-      "momentumTrend": "FADING",
+      "momentumSlope": -0.0307,
+      "momentumTrend": "FLAT",
       "cvdMomentum": {
         "streak": 1,
-        "trend": "ACCELERATING"
+        "trend": "FADING"
       },
       "oiMomentum": {
         "momentum": 0.00003,
@@ -1031,22 +1031,14 @@
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": 0,
+        "delta": -42,
         "trend": "FADING"
       },
-      "setupPersistence": 10,
-      "updatedAt": 1795964137736
+      "setupPersistence": 11,
+      "updatedAt": 1795964244843
     },
     "ZECUSDT": {
       "history": [
-        {
-          "t": 1795963538864,
-          "price": 735.21,
-          "whale": 77,
-          "fr": 0.01,
-          "cvd": "up",
-          "conv": 6
-        },
         {
           "t": 1795963636196,
           "price": 733.8,
@@ -1070,12 +1062,20 @@
           "fr": 0.01,
           "cvd": "down",
           "conv": 2
+        },
+        {
+          "t": 1795964244843,
+          "price": 732.43,
+          "whale": 15,
+          "fr": 0.01,
+          "cvd": "down",
+          "conv": -3
         }
       ],
-      "momentumSlope": -0.0935,
-      "momentumTrend": "FADING",
+      "momentumSlope": -0.0093,
+      "momentumTrend": "FLAT",
       "cvdMomentum": {
-        "streak": 3,
+        "streak": 4,
         "trend": "FADING"
       },
       "oiMomentum": {
@@ -1084,11 +1084,11 @@
         "proxy": true
       },
       "whaleMomentum": {
-        "delta": -40,
-        "trend": "FADING"
+        "delta": 8,
+        "trend": "ACCELERATING"
       },
-      "setupPersistence": 1,
-      "updatedAt": 1795964137736
+      "setupPersistence": 2,
+      "updatedAt": 1795964244843
     }
   }
 }
