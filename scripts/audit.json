@@ -1,288 +1,5 @@
 [
   {
-    "timestamp": "2026-12-01T09:30:54.662Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 3,
-    "monitored": 3
-  },
-  {
-    "timestamp": "2026-12-01T09:32:34.302Z",
-    "job": "market-fetcher",
-    "action": "fetch_complete",
-    "totalPairs": 49,
-    "successCount": 42,
-    "cryptoCount": 20,
-    "stockScored": 22,
-    "stockFrozen": 7
-  },
-  {
-    "timestamp": "2026-12-01T09:32:34.389Z",
-    "job": "leaderboard-decider",
-    "action": "job_start",
-    "minScore": 6,
-    "bullConfMin": 5,
-    "cooldownMin": 60,
-    "staleWatchHrs": 24,
-    "exitCvdCycles": 3,
-    "exitScoreMin": 3,
-    "allowAH": false,
-    "allowPre": false,
-    "ghRepo": "ahsan520/test2",
-    "tgEnabled": true,
-    "dryRun": false
-  },
-  {
-    "timestamp": "2026-12-01T09:32:35.947Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 3
-  },
-  {
-    "timestamp": "2026-12-01T09:32:35.956Z",
-    "job": "leaderboard-decider",
-    "action": "monitor_complete",
-    "openBefore": 3,
-    "openAfter": 3,
-    "alerts": 0
-  },
-  {
-    "timestamp": "2026-12-01T09:32:35.970Z",
-    "job": "leaderboard-decider",
-    "action": "st15_wait_retest",
-    "pair": "FETUSDT",
-    "id": "ST15-FET-20261201T091500Z",
-    "reason": "ST5 distance 3.365 ATR — EXHAUSTED zone, waiting for retest/cooldown",
-    "spikeWouldPass": false
-  },
-  {
-    "timestamp": "2026-12-01T09:32:35.981Z",
-    "job": "leaderboard-decider",
-    "action": "market_guard",
-    "canBuy": true,
-    "closeAll": false,
-    "sizeMult": 0.25,
-    "reasons": [
-      "Fear & Greed: 12 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:35.990Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "AAVEUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 740 min ago — exceeds absolute 720min sanity ceiling regardless of trend structure"
-      },
-      {
-        "code": "VOLUME_THIN",
-        "reason": "5m volume did not expand — breakout lacks follow-through"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:35.997Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "APTUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 742 min ago — exceeds absolute 720min sanity ceiling regardless of trend structure"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.004Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "AVAXUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 592 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.012Z",
-    "job": "leaderboard-decider",
-    "action": "st_timing_blocked",
-    "pair": "DOGEUSDT",
-    "p2State": "BLOCK",
-    "timingScore": 0,
-    "reason": "ST5 and ST15 both BEAR — price below both ST levels"
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.086Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "FETUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 682 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      },
-      {
-        "code": "VOLUME_THIN",
-        "reason": "5m volume did not expand — breakout lacks follow-through"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.095Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "IMXUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 672 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      },
-      {
-        "code": "VOLUME_THIN",
-        "reason": "5m volume did not expand — breakout lacks follow-through"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.102Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "LINKUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 617 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.109Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "RENDERUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 432 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      },
-      {
-        "code": "BPP_FADING",
-        "reason": "order-book pressure reads -19.2 (≤ -15) — book has turned against the breakout"
-      },
-      {
-        "code": "VOLUME_THIN",
-        "reason": "5m volume did not expand — breakout lacks follow-through"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.117Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "SOLUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 682 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.124Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "SUIUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 687 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.132Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "TAOUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 617 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      },
-      {
-        "code": "VOLUME_THIN",
-        "reason": "5m volume did not expand — breakout lacks follow-through"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.274Z",
-    "job": "leaderboard-decider",
-    "action": "entry_quality_blocked",
-    "pair": "XRPUSDT",
-    "blockers": [
-      {
-        "code": "TRIGGER_STALE",
-        "reason": "breakout first confirmed 617 min ago (max 25) and trend structure no longer intact — signal may already be over"
-      }
-    ]
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.285Z",
-    "job": "leaderboard-decider",
-    "action": "buy_cycle_complete",
-    "signalsFound": 0,
-    "momWatchAlerts": 0
-  },
-  {
-    "timestamp": "2026-12-01T09:32:36.292Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
-    "timestamp": "2026-12-01T09:32:37.939Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 3,
-    "monitored": 3
-  },
-  {
-    "timestamp": "2026-12-01T09:35:41.845Z",
-    "job": "market-fetcher",
-    "action": "fetch_complete",
-    "totalPairs": 49,
-    "successCount": 42,
-    "cryptoCount": 20,
-    "stockScored": 22,
-    "stockFrozen": 7
-  },
-  {
-    "timestamp": "2026-12-01T09:35:41.914Z",
-    "job": "leaderboard-decider",
-    "action": "job_start",
-    "minScore": 6,
-    "bullConfMin": 5,
-    "cooldownMin": 60,
-    "staleWatchHrs": 24,
-    "exitCvdCycles": 3,
-    "exitScoreMin": 3,
-    "allowAH": false,
-    "allowPre": false,
-    "ghRepo": "ahsan520/test2",
-    "tgEnabled": true,
-    "dryRun": false
-  },
-  {
-    "timestamp": "2026-12-01T09:35:43.827Z",
-    "job": "leaderboard-decider",
-    "action": "positions_pushed",
-    "count": 3
-  },
-  {
     "timestamp": "2026-12-01T09:35:43.834Z",
     "job": "leaderboard-decider",
     "action": "monitor_complete",
@@ -28021,381 +27738,7 @@
     "successCount": 49,
     "cryptoCount": 20,
     "stockScored": 29,
-    "stockFrozen": 0,
-    "results": [
-      {
-        "pair": "AAVEUSDT",
-        "status": "ok",
-        "conv": 2,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "APTUSDT",
-        "status": "ok",
-        "conv": 6,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "AVAXUSDT",
-        "status": "ok",
-        "conv": 1,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "BTCUSDT",
-        "status": "ok",
-        "conv": 2,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "DOGEUSDT",
-        "status": "ok",
-        "conv": 2,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "ETHUSDT",
-        "status": "ok",
-        "conv": -2,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "FETUSDT",
-        "status": "ok",
-        "conv": 5,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "GALAUSDT",
-        "status": "ok",
-        "conv": 4,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "IMXUSDT",
-        "status": "ok",
-        "conv": 4,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "LINKUSDT",
-        "status": "ok",
-        "conv": -8,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "NEARUSDT",
-        "status": "ok",
-        "conv": 6,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "RENDERUSDT",
-        "status": "ok",
-        "conv": 3,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "SOLUSDT",
-        "status": "ok",
-        "conv": 4,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "SUIUSDT",
-        "status": "ok",
-        "conv": 6,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "TAOUSDT",
-        "status": "ok",
-        "conv": 5,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "UNIUSDT",
-        "status": "ok",
-        "conv": 2,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "XLMUSDT",
-        "status": "ok",
-        "conv": 5,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "XMRUSDT",
-        "status": "ok",
-        "conv": -2,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "XRPUSDT",
-        "status": "ok",
-        "conv": 3,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "ZECUSDT",
-        "status": "ok",
-        "conv": 4,
-        "session": "24/7",
-        "assetType": "crypto"
-      },
-      {
-        "pair": "AGCC.TO",
-        "status": "ok",
-        "conv": 1,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "AMEX:EWY",
-        "status": "ok",
-        "conv": 7,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "BLACKBULL:BRENT",
-        "status": "ok",
-        "conv": 3,
-        "session": "24/7",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "BLACKBULL:WTI",
-        "status": "ok",
-        "conv": 3,
-        "session": "24/7",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "CBOE:SPCH",
-        "status": "ok",
-        "conv": 2,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "ETHY.TO",
-        "status": "ok",
-        "conv": -1,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "GLCC.TO",
-        "status": "ok",
-        "conv": 1,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "HOU.TO",
-        "status": "ok",
-        "conv": 4,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "HTAE.TO",
-        "status": "ok",
-        "conv": 8,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:AAPL",
-        "status": "ok",
-        "conv": -4,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:AMD",
-        "status": "ok",
-        "conv": 4,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:AMZN",
-        "status": "ok",
-        "conv": 6,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:CRWD",
-        "status": "ok",
-        "conv": 5,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:DOCN",
-        "status": "ok",
-        "conv": 7,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:GOOG",
-        "status": "ok",
-        "conv": 7,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:META",
-        "status": "ok",
-        "conv": 8,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:MRVL",
-        "status": "ok",
-        "conv": 5,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:MSFT",
-        "status": "ok",
-        "conv": -11,
-        "session": "open",
-        "setup": "SHORT SETUP",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:MU",
-        "status": "ok",
-        "conv": 6,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:NVDA",
-        "status": "ok",
-        "conv": 2,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:PANW",
-        "status": "ok",
-        "conv": 2,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:SIMO",
-        "status": "ok",
-        "conv": 7,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NASDAQ:ZS",
-        "status": "ok",
-        "conv": 4,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NYSE:BE",
-        "status": "ok",
-        "conv": 9,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NYSE:GE",
-        "status": "ok",
-        "conv": 7,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NYSE:GEV",
-        "status": "ok",
-        "conv": 7,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "NYSE:IONQ",
-        "status": "ok",
-        "conv": 7,
-        "session": "open",
-        "setup": "BREAKOUT",
-        "assetType": "stock"
-      },
-      {
-        "pair": "TXF.TO",
-        "status": "ok",
-        "conv": 5,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      },
-      {
-        "pair": "XDIV.TO",
-        "status": "ok",
-        "conv": -1,
-        "session": "open",
-        "setup": "WATCHING",
-        "assetType": "stock"
-      }
-    ]
+    "stockFrozen": 0
   },
   {
     "timestamp": "2026-12-01T18:32:33.173Z",
@@ -32050,6 +31393,670 @@
   },
   {
     "timestamp": "2026-12-01T18:52:38.490Z",
+    "job": "alert-runner",
+    "action": "positions_check",
+    "total": 4,
+    "monitored": 4
+  },
+  {
+    "timestamp": "2026-12-01T18:55:44.793Z",
+    "job": "market-fetcher",
+    "action": "fetch_complete",
+    "totalPairs": 49,
+    "successCount": 49,
+    "cryptoCount": 20,
+    "stockScored": 29,
+    "stockFrozen": 0,
+    "results": [
+      {
+        "pair": "AAVEUSDT",
+        "status": "ok",
+        "conv": 5,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "APTUSDT",
+        "status": "ok",
+        "conv": 9,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "AVAXUSDT",
+        "status": "ok",
+        "conv": 5,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "BTCUSDT",
+        "status": "ok",
+        "conv": 8,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "DOGEUSDT",
+        "status": "ok",
+        "conv": 6,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "ETHUSDT",
+        "status": "ok",
+        "conv": 7,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "FETUSDT",
+        "status": "ok",
+        "conv": 8,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "GALAUSDT",
+        "status": "ok",
+        "conv": 7,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "IMXUSDT",
+        "status": "ok",
+        "conv": 5,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "LINKUSDT",
+        "status": "ok",
+        "conv": 2,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "NEARUSDT",
+        "status": "ok",
+        "conv": 3,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "RENDERUSDT",
+        "status": "ok",
+        "conv": 9,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "SOLUSDT",
+        "status": "ok",
+        "conv": 5,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "SUIUSDT",
+        "status": "ok",
+        "conv": 5,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "TAOUSDT",
+        "status": "ok",
+        "conv": 7,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "UNIUSDT",
+        "status": "ok",
+        "conv": 7,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "XLMUSDT",
+        "status": "ok",
+        "conv": 9,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "XMRUSDT",
+        "status": "ok",
+        "conv": 0,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "XRPUSDT",
+        "status": "ok",
+        "conv": 8,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "ZECUSDT",
+        "status": "ok",
+        "conv": 0,
+        "session": "24/7",
+        "assetType": "crypto"
+      },
+      {
+        "pair": "AGCC.TO",
+        "status": "ok",
+        "conv": 1,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "AMEX:EWY",
+        "status": "ok",
+        "conv": 7,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "BLACKBULL:BRENT",
+        "status": "ok",
+        "conv": 3,
+        "session": "24/7",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "BLACKBULL:WTI",
+        "status": "ok",
+        "conv": 3,
+        "session": "24/7",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "CBOE:SPCH",
+        "status": "ok",
+        "conv": 2,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "ETHY.TO",
+        "status": "ok",
+        "conv": -1,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "GLCC.TO",
+        "status": "ok",
+        "conv": 1,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "HOU.TO",
+        "status": "ok",
+        "conv": 4,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "HTAE.TO",
+        "status": "ok",
+        "conv": 8,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:AAPL",
+        "status": "ok",
+        "conv": -2,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:AMD",
+        "status": "ok",
+        "conv": 4,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:AMZN",
+        "status": "ok",
+        "conv": 6,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:CRWD",
+        "status": "ok",
+        "conv": 5,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:DOCN",
+        "status": "ok",
+        "conv": 7,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:GOOG",
+        "status": "ok",
+        "conv": 7,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:META",
+        "status": "ok",
+        "conv": 8,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:MRVL",
+        "status": "ok",
+        "conv": 5,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:MSFT",
+        "status": "ok",
+        "conv": -11,
+        "session": "open",
+        "setup": "SHORT SETUP",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:MU",
+        "status": "ok",
+        "conv": 6,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:NVDA",
+        "status": "ok",
+        "conv": 2,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:PANW",
+        "status": "ok",
+        "conv": 3,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:SIMO",
+        "status": "ok",
+        "conv": 8,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NASDAQ:ZS",
+        "status": "ok",
+        "conv": 4,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NYSE:BE",
+        "status": "ok",
+        "conv": 9,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NYSE:GE",
+        "status": "ok",
+        "conv": 7,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NYSE:GEV",
+        "status": "ok",
+        "conv": 7,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "NYSE:IONQ",
+        "status": "ok",
+        "conv": 7,
+        "session": "open",
+        "setup": "BREAKOUT",
+        "assetType": "stock"
+      },
+      {
+        "pair": "TXF.TO",
+        "status": "ok",
+        "conv": 5,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      },
+      {
+        "pair": "XDIV.TO",
+        "status": "ok",
+        "conv": -1,
+        "session": "open",
+        "setup": "WATCHING",
+        "assetType": "stock"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:44.857Z",
+    "job": "leaderboard-decider",
+    "action": "job_start",
+    "minScore": 6,
+    "bullConfMin": 5,
+    "cooldownMin": 60,
+    "staleWatchHrs": 24,
+    "exitCvdCycles": 3,
+    "exitScoreMin": 3,
+    "allowAH": false,
+    "allowPre": false,
+    "ghRepo": "ahsan520/test2",
+    "tgEnabled": true,
+    "dryRun": false
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.680Z",
+    "job": "leaderboard-decider",
+    "action": "positions_pushed",
+    "count": 4
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.739Z",
+    "job": "leaderboard-decider",
+    "action": "monitor_complete",
+    "openBefore": 4,
+    "openAfter": 4,
+    "alerts": 0
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.753Z",
+    "job": "leaderboard-decider",
+    "action": "st5_wait_retest",
+    "pair": "AVAXUSDT",
+    "id": "ST5-AVAX-20261201T184000Z",
+    "reason": "ST5 distance 2.464 ATR — EXHAUSTED zone, waiting for retest/cooldown",
+    "spikeWouldPass": false
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.780Z",
+    "job": "leaderboard-decider",
+    "action": "st5_wait_retest",
+    "pair": "XLMUSDT",
+    "id": "ST5-XLM-20261201T184500Z",
+    "reason": "ST5 distance 2.48 ATR — EXHAUSTED zone, waiting for retest/cooldown",
+    "spikeWouldPass": false
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.801Z",
+    "job": "leaderboard-decider",
+    "action": "st15_wait_retest",
+    "pair": "RENDERUSDT",
+    "id": "ST15-RENDER-20261201T183000Z",
+    "reason": "ST15 distance 3.809 ATR — EXHAUSTED zone, waiting for retest/cooldown",
+    "spikeWouldPass": false
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.811Z",
+    "job": "leaderboard-decider",
+    "action": "market_guard",
+    "canBuy": true,
+    "closeAll": false,
+    "sizeMult": 0.25,
+    "reasons": [
+      "Fear & Greed: 12 (Extreme Fear) — only symbols diverging from BTC allowed, sizing at 25%"
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.818Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "AAVEUSDT",
+    "blockers": [
+      {
+        "code": "ENTRY_EXTENDED",
+        "reason": "already extended past the breakout — buying the exhaustion, not the move"
+      },
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 553 min ago (max 25) and trend structure no longer intact — signal may already be over"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.823Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "APTUSDT",
+    "blockers": [
+      {
+        "code": "FAILED_BREAKOUT",
+        "reason": "level was reclaimed on 5m then lost — failed breakout, blocks regardless of score/whale/CVD"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.829Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "AVAXUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 1155 min ago — exceeds absolute 720min sanity ceiling regardless of trend structure"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.835Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "BTCUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 460 min ago (max 25) and trend structure no longer intact — signal may already be over"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.841Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "DOGEUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 565 min ago (max 25) and trend structure no longer intact — signal may already be over"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.847Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "ETHUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 1155 min ago — exceeds absolute 720min sanity ceiling regardless of trend structure"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.852Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "FETUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 1245 min ago — exceeds absolute 720min sanity ceiling regardless of trend structure"
+      },
+      {
+        "code": "IMPULSE_EXHAUSTED",
+        "reason": "HIGH SHOCK entry (elevated volatility) without a fully confirmed BREAKOUT (trigger=TRIGGERING) — riskiest pairing, not a safer one"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.858Z",
+    "job": "leaderboard-decider",
+    "action": "st_timing_wait",
+    "pair": "GALAUSDT",
+    "p2State": "WAIT_RETEST",
+    "timingScore": 22,
+    "reason": "ST5 distance 1.356 ATR (VERY_EXTENDED) with no confirmed retest yet"
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.864Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "RENDERUSDT",
+    "blockers": [
+      {
+        "code": "VOLUME_THIN",
+        "reason": "5m volume did not expand — breakout lacks follow-through"
+      },
+      {
+        "code": "FAILED_BREAKOUT",
+        "reason": "level was reclaimed on 5m then lost — failed breakout, blocks regardless of score/whale/CVD"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.869Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "SUIUSDT",
+    "blockers": [
+      {
+        "code": "ENTRY_EXTENDED",
+        "reason": "already extended past the breakout — buying the exhaustion, not the move"
+      },
+      {
+        "code": "VOLUME_THIN",
+        "reason": "5m volume did not expand — breakout lacks follow-through"
+      },
+      {
+        "code": "FAILED_BREAKOUT",
+        "reason": "level was reclaimed on 5m then lost — failed breakout, blocks regardless of score/whale/CVD"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.875Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "TAOUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 455 min ago (max 25) and trend structure no longer intact — signal may already be over"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.880Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "UNIUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 893 min ago — exceeds absolute 720min sanity ceiling regardless of trend structure"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.885Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "XLMUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 593 min ago (max 25) and trend structure no longer intact — signal may already be over"
+      },
+      {
+        "code": "IMPULSE_EXHAUSTED",
+        "reason": "HIGH SHOCK entry (elevated volatility) without a fully confirmed BREAKOUT (trigger=TRIGGERING) — riskiest pairing, not a safer one"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.891Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "XRPUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 1180 min ago — exceeds absolute 720min sanity ceiling regardless of trend structure"
+      },
+      {
+        "code": "IMPULSE_EXHAUSTED",
+        "reason": "HIGH SHOCK entry (elevated volatility) without a fully confirmed BREAKOUT (trigger=TRIGGERING) — riskiest pairing, not a safer one"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.909Z",
+    "job": "leaderboard-decider",
+    "action": "buy_cycle_complete",
+    "signalsFound": 0,
+    "momWatchAlerts": 0
+  },
+  {
+    "timestamp": "2026-12-01T18:55:46.915Z",
+    "job": "leaderboard-decider",
+    "action": "job_complete"
+  },
+  {
+    "timestamp": "2026-12-01T18:55:48.728Z",
     "job": "alert-runner",
     "action": "positions_check",
     "total": 4,
