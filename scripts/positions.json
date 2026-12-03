@@ -106,17 +106,17 @@
     "histWinRate": 1,
     "histSample": 3,
     "caution": false,
-    "highestPnLSeen": 0.28,
+    "highestPnLSeen": 0.33,
     "lowestPnLSeen": 0.28,
     "lastR15": 63,
     "lastProfitIntel": {
       "action": "HOLD",
-      "reason": "peak 0.28% below 0.8% floor — not evaluated yet",
-      "highestPnLSeen": 0.28,
+      "reason": "peak 0.33% below 0.8% floor — not evaluated yet",
+      "highestPnLSeen": 0.33,
       "drawdownFromPeak": 0,
       "tier": null,
       "giveBack": null,
-      "evaluatedAt": 1796309171039
+      "evaluatedAt": 1796309277228
     }
   },
   "CBOE:SPCH": {
@@ -145,18 +145,18 @@
     "histWinRate": 0.5714285714285714,
     "histSample": 7,
     "caution": false,
-    "highestPnLSeen": 1.04,
+    "highestPnLSeen": 1.97,
     "lowestPnLSeen": 1.04,
-    "lastR15": 59.8,
-    "prevPnLPct": 1.04,
+    "lastR15": 60.4,
+    "prevPnLPct": 1.97,
     "lastProfitIntel": {
       "action": "HOLD",
-      "reason": "drawdown 0.00% below tier A give-back 0.50%",
-      "highestPnLSeen": 1.04,
+      "reason": "drawdown 0.00% below tier A+ give-back 0.75%",
+      "highestPnLSeen": 1.97,
       "drawdownFromPeak": 0,
-      "tier": "A",
-      "giveBack": 0.5,
-      "evaluatedAt": 1796309171039
+      "tier": "A+",
+      "giveBack": 0.75,
+      "evaluatedAt": 1796309277228
     }
   },
   "TSX:HTAE.TO": {
@@ -212,18 +212,18 @@
     "histWinRate": 0.75,
     "histSample": 4,
     "caution": false,
-    "highestPnLSeen": 1.47,
+    "highestPnLSeen": 1.62,
     "lowestPnLSeen": 1.47,
-    "lastR15": 57.5,
-    "prevPnLPct": 1.47,
+    "lastR15": 57.6,
+    "prevPnLPct": 1.62,
     "lastProfitIntel": {
       "action": "HOLD",
-      "reason": "drawdown 0.00% below tier A give-back 0.50%",
-      "highestPnLSeen": 1.47,
+      "reason": "drawdown 0.00% below tier A+ give-back 0.75%",
+      "highestPnLSeen": 1.62,
       "drawdownFromPeak": 0,
-      "tier": "A",
-      "giveBack": 0.5,
-      "evaluatedAt": 1796309171039
+      "tier": "A+",
+      "giveBack": 0.75,
+      "evaluatedAt": 1796309277228
     }
   },
   "NASDAQ:CRWD": {
@@ -242,9 +242,9 @@
     "t2": 282.33,
     "score": 8,
     "spikeScore": 0.1913731547088749,
-    "exitAlertedAt": null,
+    "exitAlertedAt": 1796309277228,
     "tier1AlertedAt": null,
-    "status": "watching",
+    "status": "exiting",
     "source": "headless_v11.0",
     "scoreSource": "latest",
     "recommended": true,
@@ -253,18 +253,20 @@
     "histSample": 4,
     "caution": false,
     "highestPnLSeen": 1.2,
-    "lowestPnLSeen": 1.2,
-    "lastR15": 70.3,
-    "prevPnLPct": 1.2,
+    "lowestPnLSeen": 0.48,
+    "lastR15": 69.7,
+    "prevPnLPct": 0.48,
     "lastProfitIntel": {
-      "action": "HOLD",
-      "reason": "drawdown 0.00% below tier A give-back 0.50%",
+      "action": "EXIT",
+      "reason": "Profit Protection Triggered: trailing stop — peak +1.20% fell 0.72% to +0.48% (≥ 0.50% trail)",
       "highestPnLSeen": 1.2,
-      "drawdownFromPeak": 0,
-      "tier": "A",
+      "drawdownFromPeak": 0.72,
+      "tier": "TRAIL",
       "giveBack": 0.5,
-      "evaluatedAt": 1796309171039
-    }
+      "evaluatedAt": 1796309277228
+    },
+    "exitPrice": 267.64,
+    "statusChangedAt": 1796309277228
   },
   "NASDAQ:DOCN": {
     "sym": "NASDAQ:DOCN",
@@ -293,8 +295,8 @@
     "histSample": 2,
     "caution": false,
     "highestPnLSeen": 0,
-    "lowestPnLSeen": 0,
-    "lastR15": 60.9,
+    "lowestPnLSeen": -0.76,
+    "lastR15": 60.4,
     "lastProfitIntel": {
       "action": "HOLD",
       "reason": "peak 0.00% below 0.8% floor — not evaluated yet",
@@ -302,37 +304,8 @@
       "drawdownFromPeak": 0,
       "tier": null,
       "giveBack": null,
-      "evaluatedAt": 1796309171039
+      "evaluatedAt": 1796309277228
     }
-  },
-  "NASDAQ:MRVL": {
-    "sym": "NASDAQ:MRVL",
-    "base": "NASDAQ:MRVL",
-    "assetType": "stock",
-    "exchangePrefix": "NASDAQ",
-    "session": "open",
-    "setup": "BREAKOUT",
-    "dir": "bull",
-    "alertedAt": 1796308281783,
-    "holdLockUntil": 1796309481783,
-    "entryPrice": 156.48,
-    "stop": 155.07,
-    "t1": 161.17,
-    "t2": 165.87,
-    "score": 8,
-    "spikeScore": 0.04427876735732391,
-    "exitAlertedAt": null,
-    "tier1AlertedAt": null,
-    "status": "tp1_hit",
-    "source": "headless_v11.0",
-    "scoreSource": "latest",
-    "recommended": false,
-    "rankScore": 0.38,
-    "histWinRate": null,
-    "histSample": 0,
-    "caution": false,
-    "exitPrice": 161.65,
-    "statusChangedAt": 1796308871207
   },
   "NASDAQ:MU": {
     "sym": "NASDAQ:MU",
@@ -390,17 +363,17 @@
     "histSample": 5,
     "caution": false,
     "highestPnLSeen": 2.36,
-    "lowestPnLSeen": 2.36,
-    "lastR15": 80.7,
-    "prevPnLPct": 2.36,
+    "lowestPnLSeen": 1.55,
+    "lastR15": 80.4,
+    "prevPnLPct": 1.55,
     "lastProfitIntel": {
       "action": "HOLD",
-      "reason": "drawdown 0.00% below tier A+ give-back 0.75%",
+      "reason": "drawdown 0.81% ≥ 0.75% but confirmed momentum weakness not met (0/2) — holding, letting it run",
       "highestPnLSeen": 2.36,
-      "drawdownFromPeak": 0,
+      "drawdownFromPeak": 0.8099999999999998,
       "tier": "A+",
       "giveBack": 0.75,
-      "evaluatedAt": 1796309171039
+      "evaluatedAt": 1796309277228
     }
   },
   "NASDAQ:SIMO": {
@@ -429,17 +402,17 @@
     "histWinRate": 0.3333333333333333,
     "histSample": 3,
     "caution": false,
-    "highestPnLSeen": 0.2,
+    "highestPnLSeen": 0.21,
     "lowestPnLSeen": 0.2,
     "lastR15": 55.3,
     "lastProfitIntel": {
       "action": "HOLD",
-      "reason": "peak 0.20% below 0.8% floor — not evaluated yet",
-      "highestPnLSeen": 0.2,
+      "reason": "peak 0.21% below 0.8% floor — not evaluated yet",
+      "highestPnLSeen": 0.21,
       "drawdownFromPeak": 0,
       "tier": null,
       "giveBack": null,
-      "evaluatedAt": 1796309171039
+      "evaluatedAt": 1796309277228
     }
   },
   "NASDAQ:ZS": {
@@ -458,9 +431,9 @@
     "t2": 314.05,
     "score": 6,
     "spikeScore": 0.8546207145947552,
-    "exitAlertedAt": null,
+    "exitAlertedAt": 1796309277228,
     "tier1AlertedAt": null,
-    "status": "watching",
+    "status": "exiting",
     "source": "headless_v11.0",
     "scoreSource": "peak",
     "recommended": false,
@@ -469,18 +442,20 @@
     "histSample": 7,
     "caution": true,
     "highestPnLSeen": 1.16,
-    "lowestPnLSeen": 1.16,
-    "lastR15": 81.3,
-    "prevPnLPct": 1.16,
+    "lowestPnLSeen": 0.26,
+    "lastR15": 80.9,
+    "prevPnLPct": 0.26,
     "lastProfitIntel": {
-      "action": "HOLD",
-      "reason": "drawdown 0.00% below tier A give-back 0.50%",
+      "action": "EXIT",
+      "reason": "Profit Protection Triggered: trailing stop — peak +1.16% fell 0.90% to +0.26% (≥ 0.50% trail)",
       "highestPnLSeen": 1.16,
-      "drawdownFromPeak": 0,
-      "tier": "A",
+      "drawdownFromPeak": 0.8999999999999999,
+      "tier": "TRAIL",
       "giveBack": 0.5,
-      "evaluatedAt": 1796309171039
-    }
+      "evaluatedAt": 1796309277228
+    },
+    "exitPrice": 297.05,
+    "statusChangedAt": 1796309277228
   },
   "NYSE:BE": {
     "sym": "NYSE:BE",
@@ -537,17 +512,17 @@
     "histWinRate": 0.5454545454545454,
     "histSample": 11,
     "caution": false,
-    "highestPnLSeen": 0.09,
+    "highestPnLSeen": 0.22,
     "lowestPnLSeen": 0.09,
-    "lastR15": 61.6,
+    "lastR15": 62,
     "lastProfitIntel": {
       "action": "HOLD",
-      "reason": "peak 0.09% below 0.8% floor — not evaluated yet",
-      "highestPnLSeen": 0.09,
+      "reason": "peak 0.22% below 0.8% floor — not evaluated yet",
+      "highestPnLSeen": 0.22,
       "drawdownFromPeak": 0,
       "tier": null,
       "giveBack": null,
-      "evaluatedAt": 1796309171039
+      "evaluatedAt": 1796309277228
     }
   },
   "NYSE:GEV": {
@@ -577,8 +552,8 @@
     "histSample": 3,
     "caution": false,
     "highestPnLSeen": 0.47,
-    "lowestPnLSeen": 0.47,
-    "lastR15": 59.5,
+    "lowestPnLSeen": 0.35,
+    "lastR15": 59.3,
     "lastProfitIntel": {
       "action": "HOLD",
       "reason": "peak 0.47% below 0.8% floor — not evaluated yet",
@@ -586,37 +561,8 @@
       "drawdownFromPeak": 0,
       "tier": null,
       "giveBack": null,
-      "evaluatedAt": 1796309171039
+      "evaluatedAt": 1796309277228
     }
-  },
-  "NYSE:IONQ": {
-    "sym": "NYSE:IONQ",
-    "base": "NYSE:IONQ",
-    "assetType": "stock",
-    "exchangePrefix": "NYSE",
-    "session": "open",
-    "setup": "BREAKOUT",
-    "dir": "bull",
-    "alertedAt": 1796308281825,
-    "holdLockUntil": 1796309481825,
-    "entryPrice": 31.47,
-    "stop": 31.187,
-    "t1": 32.414,
-    "t2": 33.358,
-    "score": 8,
-    "spikeScore": 0.5977843954445741,
-    "exitAlertedAt": null,
-    "tier1AlertedAt": null,
-    "status": "stopped",
-    "source": "headless_v11.0",
-    "scoreSource": "latest",
-    "recommended": false,
-    "rankScore": 0.547,
-    "histWinRate": 0.3333333333333333,
-    "histSample": 6,
-    "caution": false,
-    "exitPrice": 30.8166,
-    "statusChangedAt": 1796308871207
   },
   "TSX:TXF.TO": {
     "sym": "TSX:TXF.TO",
