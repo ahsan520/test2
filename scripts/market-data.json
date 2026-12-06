@@ -1,28 +1,28 @@
 {
-  "fetchedAt": 1796515262370,
+  "fetchedAt": 1796515346522,
   "staleAfterMinutes": 30,
   "global": {
     "btcChg15m": null,
     "btcVolatility": null,
-    "fearGreed": null,
+    "fearGreed": 8,
     "btcBias4h": "LEAN BEAR",
     "btcBiasDay": "LEAN BEAR",
     "btcEmaTrend": "BELOW",
     "btcOiDiv": "NEUTRAL",
     "btcCvdTrend": "down",
     "btcTriggerOk": false,
-    "btcChg24h": -6.075,
+    "btcChg24h": -4.472,
     "btcBull4hCount": 0,
-    "updatedAt": 1796515262370
+    "updatedAt": 1796515346522
   },
   "symbols": {
     "AAVEUSDT": {
       "pair": "AAVEUSDT",
-      "price": 76.4,
-      "chg": -1.584,
-      "conv": -6,
-      "rawConv": -3,
-      "buyIntelPenalty": 3,
+      "price": 76.91,
+      "chg": 0.182,
+      "conv": -2,
+      "rawConv": -2,
+      "buyIntelPenalty": 0,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -32,22 +32,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 76.4,
-        "chg": -1.584,
-        "chg4h": -0.039,
-        "shock": 0.08332325757878999,
-        "r15": 55.2,
-        "r1h": 42.2,
-        "r4h": 33.5,
+        "p": 76.91,
+        "chg": 0.182,
+        "chg4h": 0.628,
+        "shock": 0.28768184329773877,
+        "r15": 59,
+        "r1h": 43.9,
+        "r4h": 34.6,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
-        "cvdTrend": "down",
-        "cvdStrength": 0.096,
-        "obi": 30.617486296945867,
-        "fr": -0.00393537718438,
+        "cvdTrend": "up",
+        "cvdStrength": 0.571,
+        "obi": -45.94511269129743,
+        "fr": -0.0035874667316099997,
         "oiDiv": "NEUTRAL",
-        "conv": -6,
+        "conv": -2,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -95,15 +95,12 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -3,
-        "adjustedConv": -6,
-        "buyIntelPenalty": 3,
+        "rawConv": -2,
+        "adjustedConv": -2,
+        "buyIntelPenalty": 0,
         "buyIntel": {
-          "penalty": 3,
-          "reasons": [
-            "whale 37/100 < 40 (low confidence)",
-            "1.02% below the 10-period high — buying into an active breakdown, not a dip"
-          ],
+          "penalty": 0,
+          "reasons": [],
           "freshness": {
             "consecutiveUp": 2,
             "consecutiveDown": 0,
@@ -118,13 +115,13 @@
             "reason": null
           },
           "quality": {
-            "penalty": 1,
-            "reason": "whale 37/100 < 40 (low confidence)"
+            "penalty": 0,
+            "reason": null
           },
           "pullback": {
-            "penalty": 2,
-            "reason": "1.02% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.023,
+            "penalty": 0,
+            "reason": null,
+            "pullbackPct": 0.363,
             "recentHigh": 77.19
           },
           "tod": {
@@ -134,8 +131,8 @@
           }
         },
         "trigger": {
-          "triggerStatus": "SETUP",
-          "triggerScore": 0,
+          "triggerStatus": "TRIGGERING",
+          "triggerScore": 20,
           "breakoutConfirmed": false,
           "breakoutLevel": 77.19,
           "volumeExpansion": false,
@@ -144,18 +141,22 @@
           "momentumBurstActive": false,
           "risingStreak": 5,
           "triggerReasons": [
-            "BTC short-term trigger NOT confirmed"
+            "CVD trend up",
+            "BTC short-term trigger NOT confirmed",
+            "0.36% below breakout level — approaching"
           ]
         }
       },
-      "signal": "AVOID",
-      "entryState": "CHASING",
-      "triggerStatus": "SETUP",
-      "triggerScore": 0,
+      "signal": "WEAK",
+      "entryState": "RETEST",
+      "triggerStatus": "TRIGGERING",
+      "triggerScore": 20,
       "breakoutConfirmed": false,
       "breakoutLevel": 77.19,
       "triggerReasons": [
-        "BTC short-term trigger NOT confirmed"
+        "CVD trend up",
+        "BTC short-term trigger NOT confirmed",
+        "0.36% below breakout level — approaching"
       ],
       "btcTriggerOk": false,
       "momentumContinuation": false,
@@ -249,38 +250,38 @@
         "bias4hBull": false,
         "aboveEma": false,
         "oiRising": false,
-        "cvdRising": false,
+        "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": true,
+        "obiBidHeavy": false,
         "rsiNotOb": true,
         "whaleScore60": false
       },
       "whale": {
-        "score": 37,
-        "zone": "Distribution",
-        "emoji": "🟠"
+        "score": 47,
+        "zone": "Neutral",
+        "emoji": "⚪"
       },
       "capBuy": {
         "isCapBuy": false,
-        "capScore": 0
+        "capScore": 2
       },
       "flow": "Mixed Flow",
       "grade": "D",
-      "successProb": 28,
+      "successProb": 46,
       "archetype": "Developing",
-      "peakShock": 0.08332325757878999,
-      "peakObi": 30.617486296945867,
-      "peakSince": 1796515273369,
+      "peakShock": 0.28768184329773877,
+      "peakObi": -45.94511269129743,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "APTUSDT": {
       "pair": "APTUSDT",
-      "price": 0.3246,
-      "chg": 2.204,
-      "conv": 4,
-      "rawConv": 4,
+      "price": 0.3271,
+      "chg": 4.605,
+      "conv": 3,
+      "rawConv": 3,
       "buyIntelPenalty": 0,
       "setup": {
         "label": "WATCHING",
@@ -291,22 +292,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 0.3246,
-        "chg": 2.204,
-        "chg4h": -0.185,
-        "shock": 0.6218988066419149,
-        "r15": 63.1,
-        "r1h": 46.4,
-        "r4h": 38.5,
+        "p": 0.3271,
+        "chg": 4.605,
+        "chg4h": 0.584,
+        "shock": 1.2363796149735065,
+        "r15": 66.8,
+        "r1h": 47.9,
+        "r4h": 39.6,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 1.407,
-        "obi": 26.371688809828562,
-        "fr": -0.00950723183385,
+        "cvdStrength": 2.176,
+        "obi": -2.9000110090239737,
+        "fr": -0.00929174964643,
         "oiDiv": "CONFIRM",
-        "conv": 4,
+        "conv": 3,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -361,8 +362,8 @@
             "widthATR": 3.039
           }
         },
-        "rawConv": 4,
-        "adjustedConv": 4,
+        "rawConv": 3,
+        "adjustedConv": 3,
         "buyIntelPenalty": 0,
         "buyIntel": {
           "penalty": 0,
@@ -387,7 +388,7 @@
           "pullback": {
             "penalty": 0,
             "reason": null,
-            "pullbackPct": 0.276,
+            "pullbackPct": -0.492,
             "recentHigh": 0.3255
           },
           "tod": {
@@ -398,8 +399,8 @@
         },
         "trigger": {
           "triggerStatus": "TRIGGERING",
-          "triggerScore": 45,
-          "breakoutConfirmed": false,
+          "triggerScore": 85,
+          "breakoutConfirmed": true,
           "breakoutLevel": 0.3255,
           "volumeExpansion": true,
           "btcTriggerOk": false,
@@ -407,24 +408,24 @@
           "momentumBurstActive": true,
           "risingStreak": 5,
           "triggerReasons": [
+            "price reclaimed 0.3255 (+0.15% buffer)",
             "5m volume ≥ 1.3x recent average",
             "CVD trend up",
-            "BTC short-term trigger NOT confirmed",
-            "0.28% below breakout level — approaching"
+            "BTC short-term trigger NOT confirmed"
           ]
         }
       },
       "signal": "WEAK",
-      "entryState": "RETEST",
+      "entryState": "CLEAN",
       "triggerStatus": "TRIGGERING",
-      "triggerScore": 45,
-      "breakoutConfirmed": false,
+      "triggerScore": 85,
+      "breakoutConfirmed": true,
       "breakoutLevel": 0.3255,
       "triggerReasons": [
+        "price reclaimed 0.3255 (+0.15% buffer)",
         "5m volume ≥ 1.3x recent average",
         "CVD trend up",
-        "BTC short-term trigger NOT confirmed",
-        "0.28% below breakout level — approaching"
+        "BTC short-term trigger NOT confirmed"
       ],
       "btcTriggerOk": false,
       "momentumContinuation": false,
@@ -519,7 +520,7 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 6,
+      "bullConf": 5,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
@@ -528,12 +529,12 @@
         "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": true,
+        "obiBidHeavy": false,
         "rsiNotOb": true,
         "whaleScore60": true
       },
       "whale": {
-        "score": 95,
+        "score": 88,
         "zone": "Aggressive Accum",
         "emoji": "🐋"
       },
@@ -542,22 +543,22 @@
         "capScore": 2
       },
       "flow": "Mixed Flow",
-      "grade": "A",
-      "successProb": 79,
+      "grade": "B",
+      "successProb": 70,
       "archetype": "Developing",
-      "peakShock": 0.6218988066419149,
-      "peakObi": 26.371688809828562,
-      "peakSince": 1796515273369,
+      "peakShock": 1.2363796149735065,
+      "peakObi": -2.9000110090239737,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "AVAXUSDT": {
       "pair": "AVAXUSDT",
-      "price": 5.358,
-      "chg": -2.012,
-      "conv": -6,
-      "rawConv": -4,
-      "buyIntelPenalty": 2,
+      "price": 5.384,
+      "chg": -0.554,
+      "conv": -3,
+      "rawConv": -2,
+      "buyIntelPenalty": 1,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -567,22 +568,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 5.358,
-        "chg": -2.012,
-        "chg4h": 0.019,
-        "shock": 0.17227404513485306,
-        "r15": 54.2,
-        "r1h": 42.2,
-        "r4h": 33.1,
+        "p": 5.384,
+        "chg": -0.554,
+        "chg4h": 0.504,
+        "shock": 0.2707690438833074,
+        "r15": 57.3,
+        "r1h": 43.7,
+        "r4h": 34.1,
         "emaTrend": "BELOW",
         "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 0.084,
-        "obi": -36.83286601001749,
-        "fr": 0.00440006682372,
+        "cvdStrength": 0.569,
+        "obi": -9.08908413355007,
+        "fr": 0.00469767287846,
         "oiDiv": "NEUTRAL",
-        "conv": -6,
+        "conv": -3,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -630,13 +631,13 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -4,
-        "adjustedConv": -6,
-        "buyIntelPenalty": 2,
+        "rawConv": -2,
+        "adjustedConv": -3,
+        "buyIntelPenalty": 1,
         "buyIntel": {
-          "penalty": 2,
+          "penalty": 1,
           "reasons": [
-            "1.02% below the 10-period high — buying into an active breakdown, not a dip"
+            "0.54% below the 10-period high — price already rolled over from a recent top"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -656,9 +657,9 @@
             "reason": null
           },
           "pullback": {
-            "penalty": 2,
-            "reason": "1.02% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.016,
+            "penalty": 1,
+            "reason": "0.54% below the 10-period high — price already rolled over from a recent top",
+            "pullbackPct": 0.536,
             "recentHigh": 5.413
           },
           "tod": {
@@ -668,7 +669,7 @@
           }
         },
         "trigger": {
-          "triggerStatus": "SETUP",
+          "triggerStatus": "TRIGGERING",
           "triggerScore": 20,
           "breakoutConfirmed": false,
           "breakoutLevel": 5.413,
@@ -679,19 +680,21 @@
           "risingStreak": 5,
           "triggerReasons": [
             "CVD trend up",
-            "BTC short-term trigger NOT confirmed"
+            "BTC short-term trigger NOT confirmed",
+            "0.54% below breakout level — approaching"
           ]
         }
       },
       "signal": "WEAK",
       "entryState": "CHASING",
-      "triggerStatus": "SETUP",
+      "triggerStatus": "TRIGGERING",
       "triggerScore": 20,
       "breakoutConfirmed": false,
       "breakoutLevel": 5.413,
       "triggerReasons": [
         "CVD trend up",
-        "BTC short-term trigger NOT confirmed"
+        "BTC short-term trigger NOT confirmed",
+        "0.54% below breakout level — approaching"
       ],
       "btcTriggerOk": false,
       "momentumContinuation": false,
@@ -793,7 +796,7 @@
         "whaleScore60": false
       },
       "whale": {
-        "score": 47,
+        "score": 54,
         "zone": "Neutral",
         "emoji": "⚪"
       },
@@ -803,46 +806,46 @@
       },
       "flow": "Mixed Flow",
       "grade": "D",
-      "successProb": 36,
+      "successProb": 43,
       "archetype": "Developing",
-      "peakShock": 0.17227404513485306,
-      "peakObi": -36.83286601001749,
-      "peakSince": 1796515273369,
+      "peakShock": 0.2707690438833074,
+      "peakObi": -9.08908413355007,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "BTCUSDT": {
       "pair": "BTCUSDT",
-      "price": 43097.09,
-      "chg": -6.075,
-      "conv": -5,
-      "rawConv": -2,
-      "buyIntelPenalty": 3,
+      "price": 43293.15,
+      "chg": -4.472,
+      "conv": -10,
+      "rawConv": -5,
+      "buyIntelPenalty": 5,
       "setup": {
-        "label": "WATCHING",
-        "emoji": "⏳"
+        "label": "SHORT SETUP",
+        "emoji": "🔻"
       },
       "assetType": "crypto",
       "exchangePrefix": "BINANCE",
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 43097.09,
-        "chg": -6.075,
-        "chg4h": 0.057,
-        "shock": 0.06233438908588354,
-        "r15": 47,
-        "r1h": 38.5,
-        "r4h": 24.2,
+        "p": 43293.15,
+        "chg": -4.472,
+        "chg4h": 0.498,
+        "shock": 0.21582238721303826,
+        "r15": 50,
+        "r1h": 39.9,
+        "r4h": 25.1,
         "emaTrend": "BELOW",
         "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "down",
-        "cvdStrength": 0.824,
-        "obi": 88.38032170216098,
-        "fr": 0.00151344352199,
+        "cvdStrength": 0.384,
+        "obi": -7.4917105741279135,
+        "fr": 0.00148564875867,
         "oiDiv": "NEUTRAL",
-        "conv": -5,
+        "conv": -10,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -890,14 +893,14 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -2,
-        "adjustedConv": -5,
-        "buyIntelPenalty": 3,
+        "rawConv": -5,
+        "adjustedConv": -10,
+        "buyIntelPenalty": 5,
         "buyIntel": {
-          "penalty": 3,
+          "penalty": 5,
           "reasons": [
-            "whale 37/100 < 40 (low confidence)",
-            "2.12% below the 10-period high — buying into an active breakdown, not a dip"
+            "bullConf 2/10 < 3 (thin signal) · whale 14/100 < 40 (low confidence)",
+            "1.68% below the 10-period high — buying into an active breakdown, not a dip"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -913,13 +916,13 @@
             "reason": null
           },
           "quality": {
-            "penalty": 1,
-            "reason": "whale 37/100 < 40 (low confidence)"
+            "penalty": 3,
+            "reason": "bullConf 2/10 < 3 (thin signal) · whale 14/100 < 40 (low confidence)"
           },
           "pullback": {
             "penalty": 2,
-            "reason": "2.12% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 2.121,
+            "reason": "1.68% below the 10-period high — buying into an active breakdown, not a dip",
+            "pullbackPct": 1.676,
             "recentHigh": 44031
           },
           "tod": {
@@ -1038,7 +1041,7 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 3,
+      "bullConf": 2,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
@@ -1047,36 +1050,36 @@
         "cvdRising": false,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": true,
+        "obiBidHeavy": false,
         "rsiNotOb": true,
         "whaleScore60": false
       },
       "whale": {
-        "score": 37,
-        "zone": "Distribution",
-        "emoji": "🟠"
+        "score": 14,
+        "zone": "Heavy Dist",
+        "emoji": "🔴"
       },
       "capBuy": {
         "isCapBuy": false,
         "capScore": 0
       },
-      "flow": "Mixed Flow",
+      "flow": "Institutional↓",
       "grade": "D",
-      "successProb": 28,
+      "successProb": 20,
       "archetype": "Developing",
-      "peakShock": 0.06233438908588354,
-      "peakObi": 88.38032170216098,
-      "peakSince": 1796515273369,
+      "peakShock": 0.21582238721303826,
+      "peakObi": -7.4917105741279135,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "DOGEUSDT": {
       "pair": "DOGEUSDT",
-      "price": 0.04462,
-      "chg": -5.265,
-      "conv": -3,
+      "price": 0.04488,
+      "chg": -3.567,
+      "conv": -2,
       "rawConv": -1,
-      "buyIntelPenalty": 2,
+      "buyIntelPenalty": 1,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -1086,22 +1089,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 0.04462,
-        "chg": -5.265,
-        "chg4h": 0.112,
-        "shock": 0.14377897967735712,
-        "r15": 55.5,
-        "r1h": 37.4,
-        "r4h": 28.9,
+        "p": 0.04488,
+        "chg": -3.567,
+        "chg4h": 0.696,
+        "shock": 0.35222508672121966,
+        "r15": 58.7,
+        "r1h": 38.9,
+        "r4h": 30,
         "emaTrend": "BELOW",
         "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 0.078,
-        "obi": 6.961353974102547,
-        "fr": 0.00000135729983,
+        "cvdStrength": 0.661,
+        "obi": 18.179316912743694,
+        "fr": -0.00004440254981,
         "oiDiv": "NEUTRAL",
-        "conv": -3,
+        "conv": -2,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -1150,12 +1153,12 @@
           "consolidation": null
         },
         "rawConv": -1,
-        "adjustedConv": -3,
-        "buyIntelPenalty": 2,
+        "adjustedConv": -2,
+        "buyIntelPenalty": 1,
         "buyIntel": {
-          "penalty": 2,
+          "penalty": 1,
           "reasons": [
-            "1.50% below the 10-period high — buying into an active breakdown, not a dip"
+            "0.93% below the 10-period high — price already rolled over from a recent top"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -1175,9 +1178,9 @@
             "reason": null
           },
           "pullback": {
-            "penalty": 2,
-            "reason": "1.50% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.501,
+            "penalty": 1,
+            "reason": "0.93% below the 10-period high — price already rolled over from a recent top",
+            "pullbackPct": 0.927,
             "recentHigh": 0.0453
           },
           "tod": {
@@ -1298,7 +1301,7 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 4,
+      "bullConf": 5,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
@@ -1307,7 +1310,7 @@
         "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": false,
+        "obiBidHeavy": true,
         "rsiNotOb": true,
         "whaleScore60": true
       },
@@ -1321,22 +1324,22 @@
         "capScore": 2
       },
       "flow": "Mixed Flow",
-      "grade": "D",
-      "successProb": 49,
-      "archetype": "Developing",
-      "peakShock": 0.14377897967735712,
-      "peakObi": 6.961353974102547,
-      "peakSince": 1796515273369,
+      "grade": "C",
+      "successProb": 61,
+      "archetype": "Mean Reversion",
+      "peakShock": 0.35222508672121966,
+      "peakObi": 18.179316912743694,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "ETHUSDT": {
       "pair": "ETHUSDT",
-      "price": 1329.55,
-      "chg": -6.767,
-      "conv": -6,
-      "rawConv": -3,
-      "buyIntelPenalty": 3,
+      "price": 1337.53,
+      "chg": -5.311,
+      "conv": -2,
+      "rawConv": -1,
+      "buyIntelPenalty": 1,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -1346,22 +1349,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 1329.55,
-        "chg": -6.767,
-        "chg4h": -0.005,
-        "shock": 0.08142895036393777,
-        "r15": 50.5,
-        "r1h": 37.4,
-        "r4h": 29.5,
+        "p": 1337.53,
+        "chg": -5.311,
+        "chg4h": 0.583,
+        "shock": 0.20019687136769312,
+        "r15": 54.1,
+        "r1h": 39,
+        "r4h": 30.7,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
-        "cvdTrend": "down",
-        "cvdStrength": 0.379,
-        "obi": 92.70748499005718,
-        "fr": -0.00209991503203,
+        "cvdTrend": "up",
+        "cvdStrength": 0.209,
+        "obi": 6.926663494074746,
+        "fr": -0.00216397151223,
         "oiDiv": "NEUTRAL",
-        "conv": -6,
+        "conv": -2,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -1409,14 +1412,13 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -3,
-        "adjustedConv": -6,
-        "buyIntelPenalty": 3,
+        "rawConv": -1,
+        "adjustedConv": -2,
+        "buyIntelPenalty": 1,
         "buyIntel": {
-          "penalty": 3,
+          "penalty": 1,
           "reasons": [
-            "whale 37/100 < 40 (low confidence)",
-            "1.55% below the 10-period high — buying into an active breakdown, not a dip"
+            "0.96% below the 10-period high — price already rolled over from a recent top"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -1432,13 +1434,13 @@
             "reason": null
           },
           "quality": {
-            "penalty": 1,
-            "reason": "whale 37/100 < 40 (low confidence)"
+            "penalty": 0,
+            "reason": null
           },
           "pullback": {
-            "penalty": 2,
-            "reason": "1.55% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.553,
+            "penalty": 1,
+            "reason": "0.96% below the 10-period high — price already rolled over from a recent top",
+            "pullbackPct": 0.963,
             "recentHigh": 1350.53
           },
           "tod": {
@@ -1449,7 +1451,7 @@
         },
         "trigger": {
           "triggerStatus": "SETUP",
-          "triggerScore": 0,
+          "triggerScore": 20,
           "breakoutConfirmed": false,
           "breakoutLevel": 1350.53,
           "volumeExpansion": false,
@@ -1458,17 +1460,19 @@
           "momentumBurstActive": false,
           "risingStreak": 5,
           "triggerReasons": [
+            "CVD trend up",
             "BTC short-term trigger NOT confirmed"
           ]
         }
       },
-      "signal": "AVOID",
+      "signal": "WEAK",
       "entryState": "CHASING",
       "triggerStatus": "SETUP",
-      "triggerScore": 0,
+      "triggerScore": 20,
       "breakoutConfirmed": false,
       "breakoutLevel": 1350.53,
       "triggerReasons": [
+        "CVD trend up",
         "BTC short-term trigger NOT confirmed"
       ],
       "btcTriggerOk": false,
@@ -1557,70 +1561,70 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 3,
+      "bullConf": 4,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
         "aboveEma": false,
         "oiRising": false,
-        "cvdRising": false,
+        "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": true,
+        "obiBidHeavy": false,
         "rsiNotOb": true,
-        "whaleScore60": false
+        "whaleScore60": true
       },
       "whale": {
-        "score": 37,
-        "zone": "Distribution",
-        "emoji": "🟠"
+        "score": 70,
+        "zone": "Smart Money Buy",
+        "emoji": "💚"
       },
       "capBuy": {
         "isCapBuy": false,
-        "capScore": 0
+        "capScore": 2
       },
       "flow": "Mixed Flow",
-      "grade": "D",
-      "successProb": 28,
-      "archetype": "Developing",
-      "peakShock": 0.08142895036393777,
-      "peakObi": 92.70748499005718,
-      "peakSince": 1796515273369,
+      "grade": "C",
+      "successProb": 54,
+      "archetype": "Mean Reversion",
+      "peakShock": 0.20019687136769312,
+      "peakObi": 6.926663494074746,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "FETUSDT": {
       "pair": "FETUSDT",
-      "price": 0.095,
-      "chg": -1.452,
-      "conv": -10,
-      "rawConv": -5,
-      "buyIntelPenalty": 5,
+      "price": 0.0957,
+      "chg": 0.631,
+      "conv": 2,
+      "rawConv": 3,
+      "buyIntelPenalty": 1,
       "setup": {
-        "label": "SHORT SETUP",
-        "emoji": "🔻"
+        "label": "WATCHING",
+        "emoji": "⏳"
       },
       "assetType": "crypto",
       "exchangePrefix": "BINANCE",
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 0.095,
-        "chg": -1.452,
-        "chg4h": -0.105,
-        "shock": 0.04130585110299117,
-        "r15": 50.6,
-        "r1h": 39.8,
-        "r4h": 30.6,
+        "p": 0.0957,
+        "chg": 0.631,
+        "chg4h": 0.631,
+        "shock": 1.041101324088391,
+        "r15": 55.1,
+        "r1h": 41.5,
+        "r4h": 31.8,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
-        "cvdTrend": "down",
-        "cvdStrength": 0.309,
-        "obi": -10.156761260267661,
-        "fr": 0.00004456724956,
+        "cvdTrend": "up",
+        "cvdStrength": 0.427,
+        "obi": 25.138123168656634,
+        "fr": 0.0005016096315599999,
         "oiDiv": "NEUTRAL",
-        "conv": -10,
+        "conv": 2,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -1668,14 +1672,13 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -5,
-        "adjustedConv": -10,
-        "buyIntelPenalty": 5,
+        "rawConv": 3,
+        "adjustedConv": 2,
+        "buyIntelPenalty": 1,
         "buyIntel": {
-          "penalty": 5,
+          "penalty": 1,
           "reasons": [
-            "bullConf 2/10 < 3 (thin signal) · whale 14/100 < 40 (low confidence)",
-            "1.66% below the 10-period high — buying into an active breakdown, not a dip"
+            "0.93% below the 10-period high — price already rolled over from a recent top"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -1691,13 +1694,13 @@
             "reason": null
           },
           "quality": {
-            "penalty": 3,
-            "reason": "bullConf 2/10 < 3 (thin signal) · whale 14/100 < 40 (low confidence)"
+            "penalty": 0,
+            "reason": null
           },
           "pullback": {
-            "penalty": 2,
-            "reason": "1.66% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.656,
+            "penalty": 1,
+            "reason": "0.93% below the 10-period high — price already rolled over from a recent top",
+            "pullbackPct": 0.932,
             "recentHigh": 0.0966
           },
           "tod": {
@@ -1708,7 +1711,7 @@
         },
         "trigger": {
           "triggerStatus": "SETUP",
-          "triggerScore": 25,
+          "triggerScore": 45,
           "breakoutConfirmed": false,
           "breakoutLevel": 0.0966,
           "volumeExpansion": true,
@@ -1718,18 +1721,20 @@
           "risingStreak": 2,
           "triggerReasons": [
             "5m volume ≥ 1.3x recent average",
+            "CVD trend up",
             "BTC short-term trigger NOT confirmed"
           ]
         }
       },
-      "signal": "AVOID",
+      "signal": "WEAK",
       "entryState": "CHASING",
       "triggerStatus": "SETUP",
-      "triggerScore": 25,
+      "triggerScore": 45,
       "breakoutConfirmed": false,
       "breakoutLevel": 0.0966,
       "triggerReasons": [
         "5m volume ≥ 1.3x recent average",
+        "CVD trend up",
         "BTC short-term trigger NOT confirmed"
       ],
       "btcTriggerOk": false,
@@ -1818,45 +1823,45 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 2,
+      "bullConf": 5,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
         "aboveEma": false,
         "oiRising": false,
-        "cvdRising": false,
+        "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": false,
+        "obiBidHeavy": true,
         "rsiNotOb": true,
-        "whaleScore60": false
+        "whaleScore60": true
       },
       "whale": {
-        "score": 14,
-        "zone": "Heavy Dist",
-        "emoji": "🔴"
+        "score": 85,
+        "zone": "Aggressive Accum",
+        "emoji": "🐋"
       },
       "capBuy": {
         "isCapBuy": false,
-        "capScore": 0
+        "capScore": 2
       },
-      "flow": "Institutional↓",
-      "grade": "D",
-      "successProb": 20,
+      "flow": "Mixed Flow",
+      "grade": "B",
+      "successProb": 64,
       "archetype": "Developing",
-      "peakShock": 0.04130585110299117,
-      "peakObi": -10.156761260267661,
-      "peakSince": 1796515273369,
+      "peakShock": 1.041101324088391,
+      "peakObi": 25.138123168656634,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "GALAUSDT": {
       "pair": "GALAUSDT",
-      "price": 0.001114,
-      "chg": 2.108,
-      "conv": 0,
-      "rawConv": 1,
-      "buyIntelPenalty": 1,
+      "price": 0.001122,
+      "chg": 3.793,
+      "conv": 4,
+      "rawConv": 4,
+      "buyIntelPenalty": 0,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -1866,22 +1871,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 0.001114,
-        "chg": 2.108,
-        "chg4h": -0.447,
-        "shock": 0.651927967848014,
-        "r15": 62.6,
-        "r1h": 44.7,
-        "r4h": 35.2,
+        "p": 0.001122,
+        "chg": 3.793,
+        "chg4h": 0.268,
+        "shock": 1.4721882978138037,
+        "r15": 67.6,
+        "r1h": 46.1,
+        "r4h": 36.1,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 0.83,
-        "obi": -3.3378654672569654,
-        "fr": -0.00177513693962,
+        "cvdStrength": 1.546,
+        "obi": 7.563808945304815,
+        "fr": -0.0012587237114699999,
         "oiDiv": "CONFIRM",
-        "conv": 0,
+        "conv": 4,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -1936,14 +1941,12 @@
             "widthATR": 3.177
           }
         },
-        "rawConv": 1,
-        "adjustedConv": 0,
-        "buyIntelPenalty": 1,
+        "rawConv": 4,
+        "adjustedConv": 4,
+        "buyIntelPenalty": 0,
         "buyIntel": {
-          "penalty": 1,
-          "reasons": [
-            "0.54% below the 10-period high — price already rolled over from a recent top"
-          ],
+          "penalty": 0,
+          "reasons": [],
           "freshness": {
             "consecutiveUp": 4,
             "consecutiveDown": 0,
@@ -1962,9 +1965,9 @@
             "reason": null
           },
           "pullback": {
-            "penalty": 1,
-            "reason": "0.54% below the 10-period high — price already rolled over from a recent top",
-            "pullbackPct": 0.536,
+            "penalty": 0,
+            "reason": null,
+            "pullbackPct": -0.179,
             "recentHigh": 0.00112
           },
           "tod": {
@@ -1975,8 +1978,8 @@
         },
         "trigger": {
           "triggerStatus": "TRIGGERING",
-          "triggerScore": 45,
-          "breakoutConfirmed": false,
+          "triggerScore": 85,
+          "breakoutConfirmed": true,
           "breakoutLevel": 0.00112,
           "volumeExpansion": true,
           "btcTriggerOk": false,
@@ -1984,24 +1987,24 @@
           "momentumBurstActive": true,
           "risingStreak": 4,
           "triggerReasons": [
+            "price reclaimed 0.00112 (+0.15% buffer)",
             "5m volume ≥ 1.3x recent average",
             "CVD trend up",
-            "BTC short-term trigger NOT confirmed",
-            "0.54% below breakout level — approaching"
+            "BTC short-term trigger NOT confirmed"
           ]
         }
       },
       "signal": "WEAK",
-      "entryState": "CHASING",
+      "entryState": "BREAKOUT",
       "triggerStatus": "TRIGGERING",
-      "triggerScore": 45,
-      "breakoutConfirmed": false,
+      "triggerScore": 85,
+      "breakoutConfirmed": true,
       "breakoutLevel": 0.00112,
       "triggerReasons": [
+        "price reclaimed 0.00112 (+0.15% buffer)",
         "5m volume ≥ 1.3x recent average",
         "CVD trend up",
-        "BTC short-term trigger NOT confirmed",
-        "0.54% below breakout level — approaching"
+        "BTC short-term trigger NOT confirmed"
       ],
       "btcTriggerOk": false,
       "momentumContinuation": false,
@@ -2096,21 +2099,21 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 5,
+      "bullConf": 6,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
         "aboveEma": false,
         "oiRising": true,
         "cvdRising": true,
-        "volExpansion": false,
+        "volExpansion": true,
         "fundingHealthy": true,
         "obiBidHeavy": false,
         "rsiNotOb": true,
         "whaleScore60": true
       },
       "whale": {
-        "score": 80,
+        "score": 100,
         "zone": "Aggressive Accum",
         "emoji": "🐋"
       },
@@ -2118,20 +2121,20 @@
         "isCapBuy": false,
         "capScore": 2
       },
-      "flow": "Mixed Flow",
-      "grade": "B",
-      "successProb": 63,
-      "archetype": "Developing",
-      "peakShock": 0.651927967848014,
-      "peakObi": -3.3378654672569654,
-      "peakSince": 1796515273369,
+      "flow": "Whales Buying",
+      "grade": "A",
+      "successProb": 80,
+      "archetype": "Whale Accumulation",
+      "peakShock": 1.4721882978138037,
+      "peakObi": 7.563808945304815,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "IMXUSDT": {
       "pair": "IMXUSDT",
-      "price": 0.0755,
-      "chg": 2.027,
+      "price": 0.0759,
+      "chg": 3.125,
       "conv": 1,
       "rawConv": 1,
       "buyIntelPenalty": 0,
@@ -2144,20 +2147,20 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 0.0755,
-        "chg": 2.027,
-        "chg4h": 0.133,
-        "shock": 0.09430761252724974,
-        "r15": 66.8,
-        "r1h": 49.9,
-        "r4h": 36.2,
+        "p": 0.0759,
+        "chg": 3.125,
+        "chg4h": 0.663,
+        "shock": 1.2558343185819354,
+        "r15": 69.2,
+        "r1h": 51.1,
+        "r4h": 37.2,
         "emaTrend": "BELOW",
         "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 1.746,
-        "obi": -9.909036440707093,
-        "fr": 0.00410635975738,
+        "cvdStrength": 2.277,
+        "obi": -15.373747326110927,
+        "fr": 0.004433520555629999,
         "oiDiv": "NEUTRAL",
         "conv": 1,
         "supertrend15m": {
@@ -2240,7 +2243,7 @@
           "pullback": {
             "penalty": 0,
             "reason": null,
-            "pullbackPct": 0,
+            "pullbackPct": -0.53,
             "recentHigh": 0.0755
           },
           "tod": {
@@ -2251,8 +2254,8 @@
         },
         "trigger": {
           "triggerStatus": "TRIGGERING",
-          "triggerScore": 20,
-          "breakoutConfirmed": false,
+          "triggerScore": 60,
+          "breakoutConfirmed": true,
           "breakoutLevel": 0.0755,
           "volumeExpansion": false,
           "btcTriggerOk": false,
@@ -2260,22 +2263,22 @@
           "momentumBurstActive": true,
           "risingStreak": 5,
           "triggerReasons": [
+            "price reclaimed 0.0755 (+0.15% buffer)",
             "CVD trend up",
-            "BTC short-term trigger NOT confirmed",
-            "price 0.0755 already at/above level 0.0755 — inside confirmation buffer, not yet cleared"
+            "BTC short-term trigger NOT confirmed"
           ]
         }
       },
       "signal": "WEAK",
       "entryState": "CLEAN",
       "triggerStatus": "TRIGGERING",
-      "triggerScore": 20,
-      "breakoutConfirmed": false,
+      "triggerScore": 60,
+      "breakoutConfirmed": true,
       "breakoutLevel": 0.0755,
       "triggerReasons": [
+        "price reclaimed 0.0755 (+0.15% buffer)",
         "CVD trend up",
-        "BTC short-term trigger NOT confirmed",
-        "price 0.0755 already at/above level 0.0755 — inside confirmation buffer, not yet cleared"
+        "BTC short-term trigger NOT confirmed"
       ],
       "btcTriggerOk": false,
       "momentumContinuation": false,
@@ -2370,7 +2373,7 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 3,
+      "bullConf": 4,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
@@ -2381,33 +2384,33 @@
         "fundingHealthy": true,
         "obiBidHeavy": false,
         "rsiNotOb": true,
-        "whaleScore60": false
+        "whaleScore60": true
       },
       "whale": {
-        "score": 54,
-        "zone": "Neutral",
-        "emoji": "⚪"
+        "score": 62,
+        "zone": "Smart Money Buy",
+        "emoji": "💚"
       },
       "capBuy": {
         "isCapBuy": false,
         "capScore": 2
       },
       "flow": "Mixed Flow",
-      "grade": "D",
-      "successProb": 48,
+      "grade": "C",
+      "successProb": 57,
       "archetype": "Developing",
-      "peakShock": 0.09430761252724974,
-      "peakObi": -9.909036440707093,
-      "peakSince": 1796515273369,
+      "peakShock": 1.2558343185819354,
+      "peakObi": -15.373747326110927,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "LINKUSDT": {
       "pair": "LINKUSDT",
-      "price": 7.269,
-      "chg": -4.267,
-      "conv": -6,
-      "rawConv": -3,
+      "price": 7.301,
+      "chg": -2.964,
+      "conv": -5,
+      "rawConv": -2,
       "buyIntelPenalty": 3,
       "setup": {
         "label": "WATCHING",
@@ -2418,22 +2421,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 7.269,
-        "chg": -4.267,
-        "chg4h": -0.11,
-        "shock": 0.10559081772442401,
-        "r15": 50.2,
-        "r1h": 39.8,
-        "r4h": 30.3,
+        "p": 7.301,
+        "chg": -2.964,
+        "chg4h": 0.33,
+        "shock": 0.3805738309998625,
+        "r15": 53.3,
+        "r1h": 41,
+        "r4h": 31.2,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "down",
-        "cvdStrength": 0.554,
-        "obi": 53.51412362169711,
-        "fr": 0.00714684173987,
+        "cvdStrength": 0.114,
+        "obi": 38.173861769715714,
+        "fr": 0.00720366796591,
         "oiDiv": "NEUTRAL",
-        "conv": -6,
+        "conv": -5,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -2481,14 +2484,14 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -3,
-        "adjustedConv": -6,
+        "rawConv": -2,
+        "adjustedConv": -5,
         "buyIntelPenalty": 3,
         "buyIntel": {
           "penalty": 3,
           "reasons": [
             "whale 37/100 < 40 (low confidence)",
-            "1.69% below the 10-period high — buying into an active breakdown, not a dip"
+            "1.26% below the 10-period high — buying into an active breakdown, not a dip"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -2509,8 +2512,8 @@
           },
           "pullback": {
             "penalty": 2,
-            "reason": "1.69% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.691,
+            "reason": "1.26% below the 10-period high — buying into an active breakdown, not a dip",
+            "pullbackPct": 1.258,
             "recentHigh": 7.394
           },
           "tod": {
@@ -2534,7 +2537,7 @@
           ]
         }
       },
-      "signal": "AVOID",
+      "signal": "WEAK",
       "entryState": "CHASING",
       "triggerStatus": "SETUP",
       "triggerScore": 0,
@@ -2655,44 +2658,44 @@
       "grade": "D",
       "successProb": 28,
       "archetype": "Developing",
-      "peakShock": 0.10559081772442401,
-      "peakObi": 53.51412362169711,
-      "peakSince": 1796515273369,
+      "peakShock": 0.3805738309998625,
+      "peakObi": 38.173861769715714,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "NEARUSDT": {
       "pair": "NEARUSDT",
-      "price": 2.819,
-      "chg": -4.731,
-      "conv": -10,
-      "rawConv": -5,
-      "buyIntelPenalty": 5,
+      "price": 2.838,
+      "chg": -3.074,
+      "conv": -5,
+      "rawConv": -3,
+      "buyIntelPenalty": 2,
       "setup": {
-        "label": "SHORT SETUP",
-        "emoji": "🔻"
+        "label": "WATCHING",
+        "emoji": "⏳"
       },
       "assetType": "crypto",
       "exchangePrefix": "BINANCE",
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 2.819,
-        "chg": -4.731,
-        "chg4h": -0.035,
-        "shock": 0.06331849668076892,
-        "r15": 57.1,
-        "r1h": 45.1,
-        "r4h": 42.4,
+        "p": 2.838,
+        "chg": -3.074,
+        "chg4h": 0.638,
+        "shock": 0.1358178824940614,
+        "r15": 59.8,
+        "r1h": 46.4,
+        "r4h": 43.2,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
-        "cvdTrend": "down",
-        "cvdStrength": 0.164,
-        "obi": 6.103172702756739,
+        "cvdTrend": "up",
+        "cvdStrength": 0.51,
+        "obi": 3.0982344083398003,
         "fr": 0.01,
         "oiDiv": "NEUTRAL",
-        "conv": -10,
+        "conv": -5,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -2740,14 +2743,13 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -5,
-        "adjustedConv": -10,
-        "buyIntelPenalty": 5,
+        "rawConv": -3,
+        "adjustedConv": -5,
+        "buyIntelPenalty": 2,
         "buyIntel": {
-          "penalty": 5,
+          "penalty": 2,
           "reasons": [
-            "bullConf 2/10 < 3 (thin signal) · whale 30/100 < 40 (low confidence)",
-            "2.39% below the 10-period high — buying into an active breakdown, not a dip"
+            "1.73% below the 10-period high — buying into an active breakdown, not a dip"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -2763,13 +2765,13 @@
             "reason": null
           },
           "quality": {
-            "penalty": 3,
-            "reason": "bullConf 2/10 < 3 (thin signal) · whale 30/100 < 40 (low confidence)"
+            "penalty": 0,
+            "reason": null
           },
           "pullback": {
             "penalty": 2,
-            "reason": "2.39% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 2.389,
+            "reason": "1.73% below the 10-period high — buying into an active breakdown, not a dip",
+            "pullbackPct": 1.731,
             "recentHigh": 2.888
           },
           "tod": {
@@ -2780,7 +2782,7 @@
         },
         "trigger": {
           "triggerStatus": "SETUP",
-          "triggerScore": 0,
+          "triggerScore": 20,
           "breakoutConfirmed": false,
           "breakoutLevel": 2.888,
           "volumeExpansion": false,
@@ -2789,17 +2791,19 @@
           "momentumBurstActive": false,
           "risingStreak": 5,
           "triggerReasons": [
+            "CVD trend up",
             "BTC short-term trigger NOT confirmed"
           ]
         }
       },
-      "signal": "AVOID",
+      "signal": "WEAK",
       "entryState": "CHASING",
       "triggerStatus": "SETUP",
-      "triggerScore": 0,
+      "triggerScore": 20,
       "breakoutConfirmed": false,
       "breakoutLevel": 2.888,
       "triggerReasons": [
+        "CVD trend up",
         "BTC short-term trigger NOT confirmed"
       ],
       "btcTriggerOk": false,
@@ -2888,45 +2892,45 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 2,
+      "bullConf": 4,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
         "aboveEma": false,
         "oiRising": false,
-        "cvdRising": false,
+        "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
         "obiBidHeavy": false,
         "rsiNotOb": true,
-        "whaleScore60": false
+        "whaleScore60": true
       },
       "whale": {
-        "score": 30,
-        "zone": "Distribution",
-        "emoji": "🟠"
+        "score": 62,
+        "zone": "Smart Money Buy",
+        "emoji": "💚"
       },
       "capBuy": {
         "isCapBuy": false,
-        "capScore": 0
+        "capScore": 2
       },
-      "flow": "Institutional↓",
+      "flow": "Mixed Flow",
       "grade": "D",
-      "successProb": 20,
+      "successProb": 47,
       "archetype": "Developing",
-      "peakShock": 0.06331849668076892,
-      "peakObi": 6.103172702756739,
-      "peakSince": 1796515273369,
+      "peakShock": 0.1358178824940614,
+      "peakObi": 3.0982344083398003,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "RENDERUSDT": {
       "pair": "RENDERUSDT",
-      "price": 1.013,
-      "chg": -2.783,
-      "conv": -3,
-      "rawConv": -2,
-      "buyIntelPenalty": 1,
+      "price": 1.019,
+      "chg": -1.355,
+      "conv": 0,
+      "rawConv": 0,
+      "buyIntelPenalty": 0,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -2936,22 +2940,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 1.013,
-        "chg": -2.783,
-        "chg4h": -0.295,
-        "shock": 0.37807974181707316,
-        "r15": 54.8,
-        "r1h": 41.5,
-        "r4h": 28.5,
+        "p": 1.019,
+        "chg": -1.355,
+        "chg4h": 0.295,
+        "shock": 0.46619949920552667,
+        "r15": 58.3,
+        "r1h": 42.9,
+        "r4h": 29.4,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 0.615,
-        "obi": 9.785232346111968,
+        "cvdStrength": 1.205,
+        "obi": 13.880563058980751,
         "fr": 0.005,
         "oiDiv": "NEUTRAL",
-        "conv": -3,
+        "conv": 0,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -3006,14 +3010,12 @@
             "widthATR": 2.908
           }
         },
-        "rawConv": -2,
-        "adjustedConv": -3,
-        "buyIntelPenalty": 1,
+        "rawConv": 0,
+        "adjustedConv": 0,
+        "buyIntelPenalty": 0,
         "buyIntel": {
-          "penalty": 1,
-          "reasons": [
-            "0.88% below the 10-period high — price already rolled over from a recent top"
-          ],
+          "penalty": 0,
+          "reasons": [],
           "freshness": {
             "consecutiveUp": 1,
             "consecutiveDown": 0,
@@ -3032,9 +3034,9 @@
             "reason": null
           },
           "pullback": {
-            "penalty": 1,
-            "reason": "0.88% below the 10-period high — price already rolled over from a recent top",
-            "pullbackPct": 0.881,
+            "penalty": 0,
+            "reason": null,
+            "pullbackPct": 0.294,
             "recentHigh": 1.022
           },
           "tod": {
@@ -3050,18 +3052,18 @@
           "breakoutLevel": 1.022,
           "volumeExpansion": false,
           "btcTriggerOk": false,
-          "momentumContinuation": true,
+          "momentumContinuation": false,
           "momentumBurstActive": true,
           "risingStreak": 5,
           "triggerReasons": [
             "CVD trend up",
             "BTC short-term trigger NOT confirmed",
-            "momentum continuation — 5 consecutive rising 5m closes (min 3), ST5 BULL/EXHAUSTED, CVD confirming"
+            "0.29% below breakout level — approaching"
           ]
         }
       },
-      "signal": "AVOID",
-      "entryState": "CHASING",
+      "signal": "WEAK",
+      "entryState": "RETEST",
       "triggerStatus": "TRIGGERING",
       "triggerScore": 20,
       "breakoutConfirmed": false,
@@ -3069,10 +3071,10 @@
       "triggerReasons": [
         "CVD trend up",
         "BTC short-term trigger NOT confirmed",
-        "momentum continuation — 5 consecutive rising 5m closes (min 3), ST5 BULL/EXHAUSTED, CVD confirming"
+        "0.29% below breakout level — approaching"
       ],
       "btcTriggerOk": false,
-      "momentumContinuation": true,
+      "momentumContinuation": false,
       "risingStreak": 5,
       "supertrend15m": {
         "period": 10,
@@ -3164,7 +3166,7 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 4,
+      "bullConf": 5,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
@@ -3173,7 +3175,7 @@
         "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": false,
+        "obiBidHeavy": true,
         "rsiNotOb": true,
         "whaleScore60": true
       },
@@ -3187,22 +3189,22 @@
         "capScore": 2
       },
       "flow": "Mixed Flow",
-      "grade": "C",
-      "successProb": 54,
+      "grade": "B",
+      "successProb": 66,
       "archetype": "Developing",
-      "peakShock": 0.37807974181707316,
-      "peakObi": 9.785232346111968,
-      "peakSince": 1796515273369,
+      "peakShock": 0.46619949920552667,
+      "peakObi": 13.880563058980751,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "SOLUSDT": {
       "pair": "SOLUSDT",
-      "price": 56.64,
-      "chg": -1.752,
-      "conv": -9,
-      "rawConv": -4,
-      "buyIntelPenalty": 5,
+      "price": 56.89,
+      "chg": -0.14,
+      "conv": -2,
+      "rawConv": 0,
+      "buyIntelPenalty": 2,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -3212,22 +3214,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 56.64,
-        "chg": -1.752,
-        "chg4h": 0.018,
-        "shock": 0.07734496530288179,
-        "r15": 53,
-        "r1h": 43.3,
-        "r4h": 32,
+        "p": 56.89,
+        "chg": -0.14,
+        "chg4h": 0.459,
+        "shock": 0.3133418110705571,
+        "r15": 55.9,
+        "r1h": 44.6,
+        "r4h": 32.8,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
-        "cvdTrend": "down",
-        "cvdStrength": 0.08,
-        "obi": 6.286310632984208,
-        "fr": -0.007308577481329999,
+        "cvdTrend": "up",
+        "cvdStrength": 0.361,
+        "obi": 4.753094063379121,
+        "fr": -0.0072993349825699995,
         "oiDiv": "NEUTRAL",
-        "conv": -9,
+        "conv": -2,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -3275,14 +3277,13 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -4,
-        "adjustedConv": -9,
-        "buyIntelPenalty": 5,
+        "rawConv": 0,
+        "adjustedConv": -2,
+        "buyIntelPenalty": 2,
         "buyIntel": {
-          "penalty": 5,
+          "penalty": 2,
           "reasons": [
-            "bullConf 2/10 < 3 (thin signal) · whale 30/100 < 40 (low confidence)",
-            "1.75% below the 10-period high — buying into an active breakdown, not a dip"
+            "1.32% below the 10-period high — buying into an active breakdown, not a dip"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -3298,13 +3299,13 @@
             "reason": null
           },
           "quality": {
-            "penalty": 3,
-            "reason": "bullConf 2/10 < 3 (thin signal) · whale 30/100 < 40 (low confidence)"
+            "penalty": 0,
+            "reason": null
           },
           "pullback": {
             "penalty": 2,
-            "reason": "1.75% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.752,
+            "reason": "1.32% below the 10-period high — buying into an active breakdown, not a dip",
+            "pullbackPct": 1.318,
             "recentHigh": 57.65
           },
           "tod": {
@@ -3315,7 +3316,7 @@
         },
         "trigger": {
           "triggerStatus": "SETUP",
-          "triggerScore": 0,
+          "triggerScore": 20,
           "breakoutConfirmed": false,
           "breakoutLevel": 57.65,
           "volumeExpansion": false,
@@ -3324,17 +3325,19 @@
           "momentumBurstActive": false,
           "risingStreak": 5,
           "triggerReasons": [
+            "CVD trend up",
             "BTC short-term trigger NOT confirmed"
           ]
         }
       },
-      "signal": "AVOID",
+      "signal": "WEAK",
       "entryState": "CHASING",
       "triggerStatus": "SETUP",
-      "triggerScore": 0,
+      "triggerScore": 20,
       "breakoutConfirmed": false,
       "breakoutLevel": 57.65,
       "triggerReasons": [
+        "CVD trend up",
         "BTC short-term trigger NOT confirmed"
       ],
       "btcTriggerOk": false,
@@ -3423,45 +3426,45 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 2,
+      "bullConf": 4,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
         "aboveEma": false,
         "oiRising": false,
-        "cvdRising": false,
+        "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
         "obiBidHeavy": false,
         "rsiNotOb": true,
-        "whaleScore60": false
+        "whaleScore60": true
       },
       "whale": {
-        "score": 30,
-        "zone": "Distribution",
-        "emoji": "🟠"
+        "score": 62,
+        "zone": "Smart Money Buy",
+        "emoji": "💚"
       },
       "capBuy": {
         "isCapBuy": false,
-        "capScore": 0
+        "capScore": 2
       },
-      "flow": "Institutional↓",
+      "flow": "Mixed Flow",
       "grade": "D",
-      "successProb": 20,
+      "successProb": 47,
       "archetype": "Developing",
-      "peakShock": 0.07734496530288179,
-      "peakObi": 6.286310632984208,
-      "peakSince": 1796515273369,
+      "peakShock": 0.3133418110705571,
+      "peakObi": 4.753094063379121,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "SUIUSDT": {
       "pair": "SUIUSDT",
-      "price": 0.562,
-      "chg": 0.663,
-      "conv": 1,
-      "rawConv": 3,
-      "buyIntelPenalty": 2,
+      "price": 0.5666,
+      "chg": 2.943,
+      "conv": 5,
+      "rawConv": 5,
+      "buyIntelPenalty": 0,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -3471,22 +3474,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 0.562,
-        "chg": 0.663,
-        "chg4h": 0.071,
-        "shock": 0.05613192212165189,
-        "r15": 55.9,
-        "r1h": 46.6,
-        "r4h": 37.7,
+        "p": 0.5666,
+        "chg": 2.943,
+        "chg4h": 0.89,
+        "shock": 0.20105737817806038,
+        "r15": 59.9,
+        "r1h": 48.4,
+        "r4h": 39.2,
         "emaTrend": "BELOW",
         "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 0.457,
-        "obi": 42.54732315309948,
-        "fr": -0.00395680421337,
+        "cvdStrength": 1.276,
+        "obi": 32.32436594068787,
+        "fr": -0.0040764278585,
         "oiDiv": "CONFIRM",
-        "conv": 1,
+        "conv": 5,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -3534,14 +3537,12 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": 3,
-        "adjustedConv": 1,
-        "buyIntelPenalty": 2,
+        "rawConv": 5,
+        "adjustedConv": 5,
+        "buyIntelPenalty": 0,
         "buyIntel": {
-          "penalty": 2,
-          "reasons": [
-            "1.11% below the 10-period high — buying into an active breakdown, not a dip"
-          ],
+          "penalty": 0,
+          "reasons": [],
           "freshness": {
             "consecutiveUp": 2,
             "consecutiveDown": 0,
@@ -3560,9 +3561,9 @@
             "reason": null
           },
           "pullback": {
-            "penalty": 2,
-            "reason": "1.11% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.109,
+            "penalty": 0,
+            "reason": null,
+            "pullbackPct": 0.299,
             "recentHigh": 0.5683
           },
           "tod": {
@@ -3572,7 +3573,7 @@
           }
         },
         "trigger": {
-          "triggerStatus": "SETUP",
+          "triggerStatus": "TRIGGERING",
           "triggerScore": 20,
           "breakoutConfirmed": false,
           "breakoutLevel": 0.5683,
@@ -3583,19 +3584,21 @@
           "risingStreak": 5,
           "triggerReasons": [
             "CVD trend up",
-            "BTC short-term trigger NOT confirmed"
+            "BTC short-term trigger NOT confirmed",
+            "0.30% below breakout level — approaching"
           ]
         }
       },
       "signal": "WEAK",
-      "entryState": "CHASING",
-      "triggerStatus": "SETUP",
+      "entryState": "RETEST",
+      "triggerStatus": "TRIGGERING",
       "triggerScore": 20,
       "breakoutConfirmed": false,
       "breakoutLevel": 0.5683,
       "triggerReasons": [
         "CVD trend up",
-        "BTC short-term trigger NOT confirmed"
+        "BTC short-term trigger NOT confirmed",
+        "0.30% below breakout level — approaching"
       ],
       "btcTriggerOk": false,
       "momentumContinuation": false,
@@ -3706,22 +3709,22 @@
         "capScore": 2
       },
       "flow": "Mixed Flow",
-      "grade": "B",
-      "successProb": 69,
+      "grade": "A",
+      "successProb": 79,
       "archetype": "Developing",
-      "peakShock": 0.05613192212165189,
-      "peakObi": 42.54732315309948,
-      "peakSince": 1796515273369,
+      "peakShock": 0.20105737817806038,
+      "peakObi": 32.32436594068787,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "TAOUSDT": {
       "pair": "TAOUSDT",
-      "price": 144.2,
-      "chg": -0.346,
-      "conv": -4,
-      "rawConv": -1,
-      "buyIntelPenalty": 3,
+      "price": 145.1,
+      "chg": 1.469,
+      "conv": 1,
+      "rawConv": 1,
+      "buyIntelPenalty": 0,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -3731,22 +3734,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 144.2,
-        "chg": -0.346,
-        "chg4h": 0,
-        "shock": 0.03299182144445218,
-        "r15": 54.8,
-        "r1h": 42.9,
-        "r4h": 31.7,
+        "p": 145.1,
+        "chg": 1.469,
+        "chg4h": 0.624,
+        "shock": 0.14496457894903664,
+        "r15": 57.8,
+        "r1h": 44.5,
+        "r4h": 32.9,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
-        "cvdTrend": "down",
-        "cvdStrength": 0.33,
-        "obi": 20.548936171304373,
-        "fr": -0.0031380986105100004,
-        "oiDiv": "NEUTRAL",
-        "conv": -4,
+        "cvdTrend": "up",
+        "cvdStrength": 0.294,
+        "obi": -15.344534822314957,
+        "fr": -0.0030003653714499997,
+        "oiDiv": "CONFIRM",
+        "conv": 1,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -3794,15 +3797,12 @@
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -1,
-        "adjustedConv": -4,
-        "buyIntelPenalty": 3,
+        "rawConv": 1,
+        "adjustedConv": 1,
+        "buyIntelPenalty": 0,
         "buyIntel": {
-          "penalty": 3,
-          "reasons": [
-            "whale 37/100 < 40 (low confidence)",
-            "1.03% below the 10-period high — buying into an active breakdown, not a dip"
-          ],
+          "penalty": 0,
+          "reasons": [],
           "freshness": {
             "consecutiveUp": 2,
             "consecutiveDown": 0,
@@ -3817,13 +3817,13 @@
             "reason": null
           },
           "quality": {
-            "penalty": 1,
-            "reason": "whale 37/100 < 40 (low confidence)"
+            "penalty": 0,
+            "reason": null
           },
           "pullback": {
-            "penalty": 2,
-            "reason": "1.03% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.03,
+            "penalty": 0,
+            "reason": null,
+            "pullbackPct": 0.412,
             "recentHigh": 145.7
           },
           "tod": {
@@ -3833,8 +3833,8 @@
           }
         },
         "trigger": {
-          "triggerStatus": "SETUP",
-          "triggerScore": 0,
+          "triggerStatus": "TRIGGERING",
+          "triggerScore": 20,
           "breakoutConfirmed": false,
           "breakoutLevel": 145.7,
           "volumeExpansion": false,
@@ -3843,18 +3843,22 @@
           "momentumBurstActive": false,
           "risingStreak": 5,
           "triggerReasons": [
-            "BTC short-term trigger NOT confirmed"
+            "CVD trend up",
+            "BTC short-term trigger NOT confirmed",
+            "0.41% below breakout level — approaching"
           ]
         }
       },
-      "signal": "AVOID",
-      "entryState": "CHASING",
-      "triggerStatus": "SETUP",
-      "triggerScore": 0,
+      "signal": "WEAK",
+      "entryState": "RETEST",
+      "triggerStatus": "TRIGGERING",
+      "triggerScore": 20,
       "breakoutConfirmed": false,
       "breakoutLevel": 145.7,
       "triggerReasons": [
-        "BTC short-term trigger NOT confirmed"
+        "CVD trend up",
+        "BTC short-term trigger NOT confirmed",
+        "0.41% below breakout level — approaching"
       ],
       "btcTriggerOk": false,
       "momentumContinuation": false,
@@ -3942,42 +3946,42 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 3,
+      "bullConf": 5,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
         "aboveEma": false,
-        "oiRising": false,
-        "cvdRising": false,
+        "oiRising": true,
+        "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": true,
+        "obiBidHeavy": false,
         "rsiNotOb": true,
-        "whaleScore60": false
+        "whaleScore60": true
       },
       "whale": {
-        "score": 37,
-        "zone": "Distribution",
-        "emoji": "🟠"
+        "score": 72,
+        "zone": "Smart Money Buy",
+        "emoji": "💚"
       },
       "capBuy": {
         "isCapBuy": false,
-        "capScore": 0
+        "capScore": 2
       },
       "flow": "Mixed Flow",
-      "grade": "D",
-      "successProb": 28,
+      "grade": "B",
+      "successProb": 66,
       "archetype": "Developing",
-      "peakShock": 0.03299182144445218,
-      "peakObi": 20.548936171304373,
-      "peakSince": 1796515273369,
+      "peakShock": 0.14496457894903664,
+      "peakObi": -15.344534822314957,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "UNIUSDT": {
       "pair": "UNIUSDT",
-      "price": 3.745,
-      "chg": -0.08,
+      "price": 3.768,
+      "chg": 1.976,
       "conv": -2,
       "rawConv": 0,
       "buyIntelPenalty": 2,
@@ -3990,20 +3994,20 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 3.745,
-        "chg": -0.08,
-        "chg4h": -0.213,
-        "shock": 0.11482351655214316,
-        "r15": 51.9,
-        "r1h": 44.7,
-        "r4h": 33.6,
+        "p": 3.768,
+        "chg": 1.976,
+        "chg4h": 0.4,
+        "shock": 0.2720104312766819,
+        "r15": 55.6,
+        "r1h": 46,
+        "r4h": 34.5,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 0.037,
-        "obi": 12.380783851058599,
-        "fr": 0.006923088021260001,
+        "cvdStrength": 0.65,
+        "obi": -25.2420987878527,
+        "fr": 0.00690963648694,
         "oiDiv": "NEUTRAL",
         "conv": -2,
         "supertrend15m": {
@@ -4059,7 +4063,7 @@
         "buyIntel": {
           "penalty": 2,
           "reasons": [
-            "1.89% below the 10-period high — buying into an active breakdown, not a dip"
+            "1.28% below the 10-period high — buying into an active breakdown, not a dip"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -4080,8 +4084,8 @@
           },
           "pullback": {
             "penalty": 2,
-            "reason": "1.89% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.886,
+            "reason": "1.28% below the 10-period high — buying into an active breakdown, not a dip",
+            "pullbackPct": 1.284,
             "recentHigh": 3.817
           },
           "tod": {
@@ -4202,7 +4206,7 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 5,
+      "bullConf": 3,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
@@ -4211,35 +4215,35 @@
         "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": true,
+        "obiBidHeavy": false,
         "rsiNotOb": true,
-        "whaleScore60": true
+        "whaleScore60": false
       },
       "whale": {
-        "score": 70,
-        "zone": "Smart Money Buy",
-        "emoji": "💚"
+        "score": 47,
+        "zone": "Neutral",
+        "emoji": "⚪"
       },
       "capBuy": {
         "isCapBuy": false,
         "capScore": 2
       },
       "flow": "Mixed Flow",
-      "grade": "C",
-      "successProb": 56,
+      "grade": "D",
+      "successProb": 36,
       "archetype": "Developing",
-      "peakShock": 0.11482351655214316,
-      "peakObi": 12.380783851058599,
-      "peakSince": 1796515273369,
+      "peakShock": 0.2720104312766819,
+      "peakObi": -25.2420987878527,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "XLMUSDT": {
       "pair": "XLMUSDT",
-      "price": 0.1174,
-      "chg": 12.56,
-      "conv": 1,
-      "rawConv": 6,
+      "price": 0.1179,
+      "chg": 14.134,
+      "conv": 3,
+      "rawConv": 8,
       "buyIntelPenalty": 5,
       "setup": {
         "label": "BREAKOUT",
@@ -4250,22 +4254,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 0.1174,
-        "chg": 12.56,
-        "chg4h": -0.085,
-        "shock": 0.09222353452102607,
-        "r15": 79.9,
-        "r1h": 67.1,
-        "r4h": 55.2,
+        "p": 0.1179,
+        "chg": 14.134,
+        "chg4h": 0.255,
+        "shock": 0.1777500717134794,
+        "r15": 81.3,
+        "r1h": 67.8,
+        "r4h": 55.8,
         "emaTrend": "ABOVE",
-        "bias4h": "LEAN BULL",
+        "bias4h": "BULL 4H",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 2.608,
-        "obi": 0,
-        "fr": -0.00647165200908,
+        "cvdStrength": 2.948,
+        "obi": 5.9763963092802665,
+        "fr": -0.00640120308146,
         "oiDiv": "CONFIRM",
-        "conv": 1,
+        "conv": 3,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -4320,28 +4324,28 @@
             "widthATR": 3.965
           }
         },
-        "rawConv": 6,
-        "adjustedConv": 1,
+        "rawConv": 8,
+        "adjustedConv": 3,
         "buyIntelPenalty": 5,
         "buyIntel": {
           "penalty": 5,
           "reasons": [
-            "2 straight green candles with RSI 80 already hot — move is losing freshness",
-            "RSI 80 ≥ 78 (very extended)",
-            "1.43% below the 10-period high — buying into an active breakdown, not a dip"
+            "2 straight green candles with RSI 81 already hot — move is losing freshness",
+            "RSI 81 ≥ 78 (very extended)",
+            "1.01% below the 10-period high — buying into an active breakdown, not a dip"
           ],
           "freshness": {
             "consecutiveUp": 2,
             "consecutiveDown": 0,
             "chasing": true,
             "penalty": 1,
-            "reason": "2 straight green candles with RSI 80 already hot — move is losing freshness",
+            "reason": "2 straight green candles with RSI 81 already hot — move is losing freshness",
             "knifePenalty": 0,
             "knifeReason": null
           },
           "extension": {
             "penalty": 2,
-            "reason": "RSI 80 ≥ 78 (very extended)"
+            "reason": "RSI 81 ≥ 78 (very extended)"
           },
           "quality": {
             "penalty": 0,
@@ -4349,8 +4353,8 @@
           },
           "pullback": {
             "penalty": 2,
-            "reason": "1.43% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.427,
+            "reason": "1.01% below the 10-period high — buying into an active breakdown, not a dip",
+            "pullbackPct": 1.008,
             "recentHigh": 0.1191
           },
           "tod": {
@@ -4492,7 +4496,7 @@
         "whaleScore60": true
       },
       "whale": {
-        "score": 80,
+        "score": 88,
         "zone": "Aggressive Accum",
         "emoji": "🐋"
       },
@@ -4502,20 +4506,20 @@
       },
       "flow": "Mixed Flow",
       "grade": "C",
-      "successProb": 50,
+      "successProb": 52,
       "archetype": "Developing",
-      "peakShock": 0.09222353452102607,
-      "peakObi": 0,
-      "peakSince": 1796515273369,
-      "bull4hCount": 26,
-      "updatedAt": 1796515262370
+      "peakShock": 0.1777500717134794,
+      "peakObi": 5.9763963092802665,
+      "peakSince": 1796515350334,
+      "bull4hCount": 27,
+      "updatedAt": 1796515346522
     },
     "XMRUSDT": {
       "pair": "XMRUSDT",
-      "price": 247.27,
-      "chg": -0.1050377731992045,
-      "conv": -3,
-      "rawConv": -1,
+      "price": 247.88,
+      "chg": 0.14139700238354716,
+      "conv": -1,
+      "rawConv": 1,
       "buyIntelPenalty": 2,
       "setup": {
         "label": "WATCHING",
@@ -4526,22 +4530,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 247.27,
-        "chg": -0.1050377731992045,
-        "chg4h": -0.016,
-        "shock": 0.3689156214928418,
-        "r15": 47.6,
-        "r1h": 32.2,
-        "r4h": 22.6,
+        "p": 247.88,
+        "chg": 0.14139700238354716,
+        "chg4h": 0.23,
+        "shock": 0.5140033162407389,
+        "r15": 48.7,
+        "r1h": 32.8,
+        "r4h": 23,
         "emaTrend": "BELOW",
-        "bias4h": "BEAR 4H",
+        "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
         "cvdTrend": "up",
-        "cvdStrength": 1.607,
-        "obi": 71.4281597810035,
+        "cvdStrength": 1.854,
+        "obi": 56.51435063045132,
         "fr": 1.4676889637312083,
-        "oiDiv": "OI DROP",
-        "conv": -3,
+        "oiDiv": "NEUTRAL",
+        "conv": -1,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -4589,13 +4593,13 @@
             "widthATR": 2.783
           }
         },
-        "rawConv": -1,
-        "adjustedConv": -3,
+        "rawConv": 1,
+        "adjustedConv": -1,
         "buyIntelPenalty": 2,
         "buyIntel": {
           "penalty": 2,
           "reasons": [
-            "1.94% below the 10-period high — buying into an active breakdown, not a dip"
+            "1.70% below the 10-period high — buying into an active breakdown, not a dip"
           ],
           "freshness": {
             "consecutiveUp": 2,
@@ -4616,8 +4620,8 @@
           },
           "pullback": {
             "penalty": 2,
-            "reason": "1.94% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.939,
+            "reason": "1.70% below the 10-period high — buying into an active breakdown, not a dip",
+            "pullbackPct": 1.697,
             "recentHigh": 252.16
           },
           "tod": {
@@ -4643,7 +4647,7 @@
           ]
         }
       },
-      "signal": "AVOID",
+      "signal": "WEAK",
       "entryState": "CHASING",
       "triggerStatus": "TRIGGERING",
       "triggerScore": 20,
@@ -4740,7 +4744,7 @@
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 3,
+      "bullConf": 4,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
@@ -4751,34 +4755,34 @@
         "fundingHealthy": false,
         "obiBidHeavy": true,
         "rsiNotOb": true,
-        "whaleScore60": false
+        "whaleScore60": true
       },
       "whale": {
-        "score": 47,
-        "zone": "Neutral",
-        "emoji": "⚪"
+        "score": 62,
+        "zone": "Smart Money Buy",
+        "emoji": "💚"
       },
       "capBuy": {
         "isCapBuy": false,
-        "capScore": 4
+        "capScore": 3
       },
       "flow": "Mixed Flow",
       "grade": "D",
-      "successProb": 36,
+      "successProb": 47,
       "archetype": "Developing",
-      "peakShock": 0.3689156214928418,
-      "peakObi": 71.4281597810035,
-      "peakSince": 1796515273369,
+      "peakShock": 0.5140033162407389,
+      "peakObi": 56.51435063045132,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "XRPUSDT": {
       "pair": "XRPUSDT",
-      "price": 0.7378,
-      "chg": 0.068,
-      "conv": -6,
-      "rawConv": -1,
-      "buyIntelPenalty": 5,
+      "price": 0.7412,
+      "chg": 1.451,
+      "conv": 0,
+      "rawConv": 1,
+      "buyIntelPenalty": 1,
       "setup": {
         "label": "WATCHING",
         "emoji": "⏳"
@@ -4788,22 +4792,22 @@
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 0.7378,
-        "chg": 0.068,
-        "chg4h": 0.71,
-        "shock": 0.46200513371725893,
-        "r15": 54,
-        "r1h": 46.3,
-        "r4h": 29.1,
+        "p": 0.7412,
+        "chg": 1.451,
+        "chg4h": 0.42,
+        "shock": 0.34217577006390365,
+        "r15": 56.9,
+        "r1h": 47.9,
+        "r4h": 30.3,
         "emaTrend": "BELOW",
         "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BEAR",
-        "cvdTrend": "down",
-        "cvdStrength": 0.367,
-        "obi": 5.705871904900413,
-        "fr": 0.00482974341543,
+        "cvdTrend": "up",
+        "cvdStrength": 0.809,
+        "obi": 1.1244779720624656,
+        "fr": 0.00409930802164,
         "oiDiv": "NEUTRAL",
-        "conv": -6,
+        "conv": 0,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
@@ -4811,57 +4815,63 @@
           "direction": "BULL",
           "previousDirection": "BULL",
           "crossUp": false,
-          "close": 0.7319,
-          "lastClosedCandle": "2026-12-05T23:30:00.000Z",
-          "distancePct": 1.391,
-          "atr": 0.00640508,
-          "distanceATR": 1.567,
-          "extensionZone": "VERY_EXTENDED",
-          "barsSinceCross": 26,
+          "close": 0.738,
+          "lastClosedCandle": "2026-12-05T23:45:00.000Z",
+          "distancePct": 2.236,
+          "atr": 0.00648457,
+          "distanceATR": 2.489,
+          "extensionZone": "EXHAUSTED",
+          "barsSinceCross": 27,
           "slope": 0,
           "slopeStrength": "WEAK",
-          "candleImpulseATR": 0.906,
+          "candleImpulseATR": 1.11,
           "retest": false,
           "consolidation": {
             "detected": false,
             "breakout": false,
             "bars": 5,
-            "rangeHigh": 0.7411,
-            "rangeLow": 0.7268,
-            "widthATR": 2.233
+            "rangeHigh": 0.7407,
+            "rangeLow": 0.7267,
+            "widthATR": 2.159
           }
         },
         "supertrend5m": {
           "period": 10,
           "multiplier": 3,
-          "value": 0.7379218,
-          "direction": "BEAR",
+          "value": 0.72781268,
+          "direction": "BULL",
           "previousDirection": "BEAR",
-          "crossUp": false,
-          "close": 0.7361,
-          "lastClosedCandle": "2026-12-05T23:50:00.000Z",
-          "distancePct": -0.247,
-          "atr": 0.00316567,
-          "distanceATR": -0.575,
-          "extensionZone": "GOOD_ENTRY",
-          "barsSinceCross": 12,
-          "slope": 0,
-          "slopeStrength": "WEAK",
-          "candleImpulseATR": 0.758,
+          "crossUp": true,
+          "close": 0.738,
+          "lastClosedCandle": "2026-12-05T23:55:00.000Z",
+          "distancePct": 1.4,
+          "atr": 0.00312911,
+          "distanceATR": 3.256,
+          "extensionZone": "EXHAUSTED",
+          "barsSinceCross": 1,
+          "slope": null,
+          "slopeStrength": null,
+          "candleImpulseATR": 0.895,
           "retest": false,
-          "consolidation": null
+          "consolidation": {
+            "detected": false,
+            "breakout": false,
+            "bars": 5,
+            "rangeHigh": 0.7368,
+            "rangeLow": 0.7267,
+            "widthATR": 3.228
+          }
         },
-        "rawConv": -1,
-        "adjustedConv": -6,
-        "buyIntelPenalty": 5,
+        "rawConv": 1,
+        "adjustedConv": 0,
+        "buyIntelPenalty": 1,
         "buyIntel": {
-          "penalty": 5,
+          "penalty": 1,
           "reasons": [
-            "bullConf 2/10 < 3 (thin signal) · whale 30/100 < 40 (low confidence)",
-            "1.21% below the 10-period high — buying into an active breakdown, not a dip"
+            "0.75% below the 10-period high — price already rolled over from a recent top"
           ],
           "freshness": {
-            "consecutiveUp": 1,
+            "consecutiveUp": 2,
             "consecutiveDown": 0,
             "chasing": false,
             "penalty": 0,
@@ -4874,13 +4884,13 @@
             "reason": null
           },
           "quality": {
-            "penalty": 3,
-            "reason": "bullConf 2/10 < 3 (thin signal) · whale 30/100 < 40 (low confidence)"
+            "penalty": 0,
+            "reason": null
           },
           "pullback": {
-            "penalty": 2,
-            "reason": "1.21% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 1.205,
+            "penalty": 1,
+            "reason": "0.75% below the 10-period high — price already rolled over from a recent top",
+            "pullbackPct": 0.75,
             "recentHigh": 0.7468
           },
           "tod": {
@@ -4890,32 +4900,38 @@
           }
         },
         "trigger": {
-          "triggerStatus": "SETUP",
-          "triggerScore": 0,
+          "triggerStatus": "TRIGGERING",
+          "triggerScore": 45,
           "breakoutConfirmed": false,
           "breakoutLevel": 0.7468,
-          "volumeExpansion": false,
+          "volumeExpansion": true,
           "btcTriggerOk": false,
-          "momentumContinuation": false,
-          "momentumBurstActive": false,
-          "risingStreak": 4,
+          "momentumContinuation": true,
+          "momentumBurstActive": true,
+          "risingStreak": 5,
           "triggerReasons": [
-            "BTC short-term trigger NOT confirmed"
+            "5m volume ≥ 1.3x recent average",
+            "CVD trend up",
+            "BTC short-term trigger NOT confirmed",
+            "momentum continuation — 5 consecutive rising 5m closes (min 3), ST5 BULL/EXHAUSTED, CVD confirming"
           ]
         }
       },
       "signal": "WEAK",
       "entryState": "CHASING",
-      "triggerStatus": "SETUP",
-      "triggerScore": 0,
+      "triggerStatus": "TRIGGERING",
+      "triggerScore": 45,
       "breakoutConfirmed": false,
       "breakoutLevel": 0.7468,
       "triggerReasons": [
-        "BTC short-term trigger NOT confirmed"
+        "5m volume ≥ 1.3x recent average",
+        "CVD trend up",
+        "BTC short-term trigger NOT confirmed",
+        "momentum continuation — 5 consecutive rising 5m closes (min 3), ST5 BULL/EXHAUSTED, CVD confirming"
       ],
       "btcTriggerOk": false,
-      "momentumContinuation": false,
-      "risingStreak": 4,
+      "momentumContinuation": true,
+      "risingStreak": 5,
       "supertrend15m": {
         "period": 10,
         "multiplier": 3,
@@ -4923,24 +4939,24 @@
         "direction": "BULL",
         "previousDirection": "BULL",
         "crossUp": false,
-        "close": 0.7319,
-        "lastClosedCandle": "2026-12-05T23:30:00.000Z",
-        "distancePct": 1.391,
-        "atr": 0.00640508,
-        "distanceATR": 1.567,
-        "extensionZone": "VERY_EXTENDED",
-        "barsSinceCross": 26,
+        "close": 0.738,
+        "lastClosedCandle": "2026-12-05T23:45:00.000Z",
+        "distancePct": 2.236,
+        "atr": 0.00648457,
+        "distanceATR": 2.489,
+        "extensionZone": "EXHAUSTED",
+        "barsSinceCross": 27,
         "slope": 0,
         "slopeStrength": "WEAK",
-        "candleImpulseATR": 0.906,
+        "candleImpulseATR": 1.11,
         "retest": false,
         "consolidation": {
           "detected": false,
           "breakout": false,
           "bars": 5,
-          "rangeHigh": 0.7411,
-          "rangeLow": 0.7268,
-          "widthATR": 2.233
+          "rangeHigh": 0.7407,
+          "rangeLow": 0.7267,
+          "widthATR": 2.159
         }
       },
       "st15Event": {
@@ -4964,170 +4980,176 @@
       "supertrend5m": {
         "period": 10,
         "multiplier": 3,
-        "value": 0.7379218,
-        "direction": "BEAR",
+        "value": 0.72781268,
+        "direction": "BULL",
         "previousDirection": "BEAR",
-        "crossUp": false,
-        "close": 0.7361,
-        "lastClosedCandle": "2026-12-05T23:50:00.000Z",
-        "distancePct": -0.247,
-        "atr": 0.00316567,
-        "distanceATR": -0.575,
-        "extensionZone": "GOOD_ENTRY",
-        "barsSinceCross": 12,
-        "slope": 0,
-        "slopeStrength": "WEAK",
-        "candleImpulseATR": 0.758,
+        "crossUp": true,
+        "close": 0.738,
+        "lastClosedCandle": "2026-12-05T23:55:00.000Z",
+        "distancePct": 1.4,
+        "atr": 0.00312911,
+        "distanceATR": 3.256,
+        "extensionZone": "EXHAUSTED",
+        "barsSinceCross": 1,
+        "slope": null,
+        "slopeStrength": null,
+        "candleImpulseATR": 0.895,
         "retest": false,
-        "consolidation": null
+        "consolidation": {
+          "detected": false,
+          "breakout": false,
+          "bars": 5,
+          "rangeHigh": 0.7368,
+          "rangeLow": 0.7267,
+          "widthATR": 3.228
+        }
       },
       "st5Event": {
-        "id": "ST5-XRP-20261205T212000Z",
+        "id": "ST5-XRP-20261205T235500Z",
         "type": "ST5_CROSS_UP",
-        "detectedAt": "2026-12-05T21:26:08.861Z",
-        "candleTime": "2026-12-05T21:20:00.000Z",
-        "close": 0.7402,
-        "supertrend": 0.72878254,
-        "distancePct": 1.567,
+        "detectedAt": "2026-12-06T00:02:29.252Z",
+        "candleTime": "2026-12-05T23:55:00.000Z",
+        "close": 0.738,
+        "supertrend": 0.72781268,
+        "distancePct": 1.4,
         "status": "SKIPPED_GATE",
         "st5AtCross": {
-          "distanceATR": 3.166,
+          "distanceATR": 3.256,
           "extensionZone": "EXHAUSTED"
         },
         "st15AtCross": {
-          "distanceATR": 3.366,
+          "distanceATR": 2.489,
           "extensionZone": "EXHAUSTED"
         }
       },
-      "bullConf": 2,
+      "bullConf": 4,
       "bullChecks": {
         "dailyBiasBull": false,
         "bias4hBull": false,
         "aboveEma": false,
         "oiRising": false,
-        "cvdRising": false,
+        "cvdRising": true,
         "volExpansion": false,
         "fundingHealthy": true,
         "obiBidHeavy": false,
         "rsiNotOb": true,
-        "whaleScore60": false
+        "whaleScore60": true
       },
       "whale": {
-        "score": 30,
-        "zone": "Distribution",
-        "emoji": "🟠"
+        "score": 62,
+        "zone": "Smart Money Buy",
+        "emoji": "💚"
       },
       "capBuy": {
         "isCapBuy": false,
-        "capScore": 0
+        "capScore": 2
       },
-      "flow": "Institutional↓",
-      "grade": "D",
-      "successProb": 20,
+      "flow": "Mixed Flow",
+      "grade": "C",
+      "successProb": 52,
       "archetype": "Developing",
-      "peakShock": 0.46200513371725893,
-      "peakObi": 5.705871904900413,
-      "peakSince": 1796515273369,
+      "peakShock": 0.34217577006390365,
+      "peakObi": 1.1244779720624656,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796514972199
+      "updatedAt": 1796515346522
     },
     "ZECUSDT": {
       "pair": "ZECUSDT",
-      "price": 826.86,
-      "chg": -9.047,
-      "conv": -8,
-      "rawConv": -4,
-      "buyIntelPenalty": 4,
+      "price": 833.76,
+      "chg": -8.463,
+      "conv": -10,
+      "rawConv": -7,
+      "buyIntelPenalty": 3,
       "setup": {
-        "label": "WATCHING",
-        "emoji": "⏳"
+        "label": "SHORT SETUP",
+        "emoji": "🔻"
       },
       "assetType": "crypto",
       "exchangePrefix": "BINANCE",
       "session": "24/7",
       "marketClosed": false,
       "d": {
-        "p": 826.86,
-        "chg": -9.047,
-        "chg4h": 0.307,
-        "shock": 0.7884790082553934,
-        "r15": 48.8,
-        "r1h": 44.2,
-        "r4h": 48.8,
+        "p": 833.76,
+        "chg": -8.463,
+        "chg4h": 0.774,
+        "shock": 0.19769405159339182,
+        "r15": 52,
+        "r1h": 44.7,
+        "r4h": 49.8,
         "emaTrend": "BELOW",
         "bias4h": "LEAN BEAR",
         "biasDay": "LEAN BULL",
         "cvdTrend": "down",
-        "cvdStrength": 3,
-        "obi": 16.51861651861653,
+        "cvdStrength": 2.289,
+        "obi": -41.034530578283174,
         "fr": 0.01,
         "oiDiv": "NEUTRAL",
-        "conv": -8,
+        "conv": -10,
         "supertrend15m": {
           "period": 10,
           "multiplier": 3,
-          "value": 809.14296984,
+          "value": 809.14296985,
           "direction": "BULL",
           "previousDirection": "BULL",
           "crossUp": false,
-          "close": 823.82,
-          "lastClosedCandle": "2026-12-05T23:30:00.000Z",
-          "distancePct": 1.814,
-          "atr": 14.178918,
-          "distanceATR": 1.035,
-          "extensionZone": "EXTENDED",
-          "barsSinceCross": 26,
+          "close": 827.16,
+          "lastClosedCandle": "2026-12-05T23:45:00.000Z",
+          "distancePct": 2.227,
+          "atr": 13.50402619,
+          "distanceATR": 1.334,
+          "extensionZone": "VERY_EXTENDED",
+          "barsSinceCross": 27,
           "slope": 0,
           "slopeStrength": "WEAK",
-          "candleImpulseATR": 0.52,
+          "candleImpulseATR": 0.55,
           "retest": false,
           "consolidation": {
             "detected": false,
             "breakout": false,
             "bars": 5,
             "rangeHigh": 859.95,
-            "rangeLow": 822.66,
-            "widthATR": 2.63
+            "rangeLow": 821.99,
+            "widthATR": 2.811
           }
         },
         "supertrend5m": {
           "period": 10,
           "multiplier": 3,
-          "value": 845.94658271,
+          "value": 845.94658272,
           "direction": "BEAR",
           "previousDirection": "BEAR",
           "crossUp": false,
-          "close": 826.74,
-          "lastClosedCandle": "2026-12-05T23:50:00.000Z",
-          "distancePct": -2.27,
-          "atr": 6.78202733,
-          "distanceATR": -2.832,
+          "close": 827.16,
+          "lastClosedCandle": "2026-12-05T23:55:00.000Z",
+          "distancePct": -2.221,
+          "atr": 6.5788246,
+          "distanceATR": -2.856,
           "extensionZone": "EXHAUSTED",
-          "barsSinceCross": 12,
-          "slope": -0.0459,
+          "barsSinceCross": 13,
+          "slope": 0,
           "slopeStrength": "WEAK",
-          "candleImpulseATR": 0.784,
+          "candleImpulseATR": 0.722,
           "retest": false,
           "consolidation": null
         },
-        "rawConv": -4,
-        "adjustedConv": -8,
-        "buyIntelPenalty": 4,
+        "rawConv": -7,
+        "adjustedConv": -10,
+        "buyIntelPenalty": 3,
         "buyIntel": {
-          "penalty": 4,
+          "penalty": 3,
           "reasons": [
-            "2 straight red candles — momentum still pointing down",
-            "whale 38/100 < 40 (low confidence)",
-            "4.74% below the 10-period high — buying into an active breakdown, not a dip"
+            "whale 7/100 < 40 (low confidence)",
+            "3.95% below the 10-period high — buying into an active breakdown, not a dip"
           ],
           "freshness": {
-            "consecutiveUp": 0,
-            "consecutiveDown": 2,
+            "consecutiveUp": 1,
+            "consecutiveDown": 0,
             "chasing": false,
             "penalty": 0,
             "reason": null,
-            "knifePenalty": 1,
-            "knifeReason": "2 straight red candles — momentum still pointing down"
+            "knifePenalty": 0,
+            "knifeReason": null
           },
           "extension": {
             "penalty": 0,
@@ -5135,12 +5157,12 @@
           },
           "quality": {
             "penalty": 1,
-            "reason": "whale 38/100 < 40 (low confidence)"
+            "reason": "whale 7/100 < 40 (low confidence)"
           },
           "pullback": {
             "penalty": 2,
-            "reason": "4.74% below the 10-period high — buying into an active breakdown, not a dip",
-            "pullbackPct": 4.742,
+            "reason": "3.95% below the 10-period high — buying into an active breakdown, not a dip",
+            "pullbackPct": 3.947,
             "recentHigh": 868.02
           },
           "tod": {
@@ -5158,14 +5180,14 @@
           "btcTriggerOk": false,
           "momentumContinuation": false,
           "momentumBurstActive": false,
-          "risingStreak": 0,
+          "risingStreak": 1,
           "triggerReasons": [
             "BTC short-term trigger NOT confirmed"
           ]
         }
       },
-      "signal": "FALLING KNIFE",
-      "entryState": "HIGH SHOCK",
+      "signal": "WEAK",
+      "entryState": "CHASING",
       "triggerStatus": "SETUP",
       "triggerScore": 0,
       "breakoutConfirmed": false,
@@ -5175,32 +5197,32 @@
       ],
       "btcTriggerOk": false,
       "momentumContinuation": false,
-      "risingStreak": 0,
+      "risingStreak": 1,
       "supertrend15m": {
         "period": 10,
         "multiplier": 3,
-        "value": 809.14296984,
+        "value": 809.14296985,
         "direction": "BULL",
         "previousDirection": "BULL",
         "crossUp": false,
-        "close": 823.82,
-        "lastClosedCandle": "2026-12-05T23:30:00.000Z",
-        "distancePct": 1.814,
-        "atr": 14.178918,
-        "distanceATR": 1.035,
-        "extensionZone": "EXTENDED",
-        "barsSinceCross": 26,
+        "close": 827.16,
+        "lastClosedCandle": "2026-12-05T23:45:00.000Z",
+        "distancePct": 2.227,
+        "atr": 13.50402619,
+        "distanceATR": 1.334,
+        "extensionZone": "VERY_EXTENDED",
+        "barsSinceCross": 27,
         "slope": 0,
         "slopeStrength": "WEAK",
-        "candleImpulseATR": 0.52,
+        "candleImpulseATR": 0.55,
         "retest": false,
         "consolidation": {
           "detected": false,
           "breakout": false,
           "bars": 5,
           "rangeHigh": 859.95,
-          "rangeLow": 822.66,
-          "widthATR": 2.63
+          "rangeLow": 821.99,
+          "widthATR": 2.811
         }
       },
       "st15Event": {
@@ -5224,20 +5246,20 @@
       "supertrend5m": {
         "period": 10,
         "multiplier": 3,
-        "value": 845.94658271,
+        "value": 845.94658272,
         "direction": "BEAR",
         "previousDirection": "BEAR",
         "crossUp": false,
-        "close": 826.74,
-        "lastClosedCandle": "2026-12-05T23:50:00.000Z",
-        "distancePct": -2.27,
-        "atr": 6.78202733,
-        "distanceATR": -2.832,
+        "close": 827.16,
+        "lastClosedCandle": "2026-12-05T23:55:00.000Z",
+        "distancePct": -2.221,
+        "atr": 6.5788246,
+        "distanceATR": -2.856,
         "extensionZone": "EXHAUSTED",
-        "barsSinceCross": 12,
-        "slope": -0.0459,
+        "barsSinceCross": 13,
+        "slope": 0,
         "slopeStrength": "WEAK",
-        "candleImpulseATR": 0.784,
+        "candleImpulseATR": 0.722,
         "retest": false,
         "consolidation": null
       },
@@ -5259,7 +5281,7 @@
           "extensionZone": "VERY_EXTENDED"
         }
       },
-      "bullConf": 4,
+      "bullConf": 3,
       "bullChecks": {
         "dailyBiasBull": true,
         "bias4hBull": false,
@@ -5268,28 +5290,28 @@
         "cvdRising": false,
         "volExpansion": false,
         "fundingHealthy": true,
-        "obiBidHeavy": true,
+        "obiBidHeavy": false,
         "rsiNotOb": true,
         "whaleScore60": false
       },
       "whale": {
-        "score": 38,
-        "zone": "Distribution",
-        "emoji": "🟠"
+        "score": 7,
+        "zone": "Heavy Dist",
+        "emoji": "🔴"
       },
       "capBuy": {
         "isCapBuy": false,
         "capScore": 1
       },
-      "flow": "Mixed Flow",
+      "flow": "Institutional↓",
       "grade": "D",
-      "successProb": 31,
+      "successProb": 21,
       "archetype": "Developing",
-      "peakShock": 0.7884790082553934,
-      "peakObi": 16.51861651861653,
-      "peakSince": 1796515273369,
+      "peakShock": 0.19769405159339182,
+      "peakObi": -41.034530578283174,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796514972199
+      "updatedAt": 1796515346522
     },
     "AGCC.TO": {
       "pair": "AGCC.TO",
@@ -5399,7 +5421,7 @@
       "archetype": "Developing",
       "peakShock": 0.0505685618729097,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 645,
       "updatedAt": 1796417887898
     },
@@ -5513,7 +5535,7 @@
       "archetype": "Developing",
       "peakShock": 1.187581675261948,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1487,
       "updatedAt": 1796432299385
     },
@@ -5627,7 +5649,7 @@
       "archetype": "Developing",
       "peakShock": 0.8120123218199607,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
       "updatedAt": 1796432299385
     },
@@ -5741,7 +5763,7 @@
       "archetype": "Developing",
       "peakShock": 2.0683364626361245,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 117,
       "updatedAt": 1796417887898
     },
@@ -5855,7 +5877,7 @@
       "archetype": "Developing",
       "peakShock": 1.151026392961877,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 794,
       "updatedAt": 1796417887898
     },
@@ -5970,7 +5992,7 @@
       "archetype": "Developing",
       "peakShock": 1.0011715430740953,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 41,
       "updatedAt": 1796417887898
     },
@@ -6084,7 +6106,7 @@
       "archetype": "Whale Accumulation",
       "peakShock": 4.167,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 539,
       "updatedAt": 1796417887898
     },
@@ -6200,7 +6222,7 @@
       "archetype": "Developing",
       "peakShock": 0.8125376643269865,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
       "updatedAt": 1796432299385
     },
@@ -6314,7 +6336,7 @@
       "archetype": "Developing",
       "peakShock": 1.2535213457230732,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 949,
       "updatedAt": 1796432299385
     },
@@ -6428,7 +6450,7 @@
       "archetype": "Developing",
       "peakShock": 0.7722881406565152,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
       "updatedAt": 1796432299385
     },
@@ -6542,7 +6564,7 @@
       "archetype": "Developing",
       "peakShock": 0.7522432860670307,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1482,
       "updatedAt": 1796432299385
     },
@@ -6656,7 +6678,7 @@
       "archetype": "Developing",
       "peakShock": 0.5159261765983454,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1187,
       "updatedAt": 1796432299385
     },
@@ -6770,7 +6792,7 @@
       "archetype": "Developing",
       "peakShock": 0.7073566485596232,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
       "updatedAt": 1796432299385
     },
@@ -6886,7 +6908,7 @@
       "archetype": "Developing",
       "peakShock": 0.9531065327498941,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
       "updatedAt": 1796432299385
     },
@@ -7000,7 +7022,7 @@
       "archetype": "Developing",
       "peakShock": 0.6583220921912148,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1430,
       "updatedAt": 1796432299385
     },
@@ -7115,7 +7137,7 @@
       "archetype": "Developing",
       "peakShock": 0.9471252898697007,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
       "updatedAt": 1796432299385
     },
@@ -7229,7 +7251,7 @@
       "archetype": "Developing",
       "peakShock": 0.9686912990323925,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1487,
       "updatedAt": 1796432299385
     },
@@ -7344,7 +7366,7 @@
       "archetype": "Developing",
       "peakShock": 1.356347994539074,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
       "updatedAt": 1796432299385
     },
@@ -7460,7 +7482,7 @@
       "archetype": "Developing",
       "peakShock": 0.818175476886813,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1966,
       "updatedAt": 1796432299385
     },
@@ -7574,7 +7596,7 @@
       "archetype": "Developing",
       "peakShock": 0.5923691353237689,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 70,
       "updatedAt": 1796432299385
     },
@@ -7690,7 +7712,7 @@
       "archetype": "Developing",
       "peakShock": 0.548378629685715,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 3289,
       "updatedAt": 1796432299385
     },
@@ -7804,7 +7826,7 @@
       "archetype": "Developing",
       "peakShock": 0.619148986456888,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1430,
       "updatedAt": 1796432299385
     },
@@ -7918,7 +7940,7 @@
       "archetype": "Developing",
       "peakShock": 0.8853887096468687,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1487,
       "updatedAt": 1796432299385
     },
@@ -8032,7 +8054,7 @@
       "archetype": "Developing",
       "peakShock": 1.002562989806799,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1417,
       "updatedAt": 1796432299385
     },
@@ -8146,7 +8168,7 @@
       "archetype": "Whale Accumulation",
       "peakShock": 1.9435590573045018,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 1487,
       "updatedAt": 1796432299385
     },
@@ -8260,7 +8282,7 @@
       "archetype": "Developing",
       "peakShock": 0.6621204285186554,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 615,
       "updatedAt": 1796417887898
     },
@@ -8372,7 +8394,7 @@
       "archetype": "Developing",
       "peakShock": 0.6859757155247181,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 823,
       "updatedAt": 1796417887898
     },
@@ -8486,9 +8508,9 @@
       "archetype": "Developing",
       "peakShock": 0.7089396441591624,
       "peakObi": 0,
-      "peakSince": 1796515273369,
+      "peakSince": 1796515350334,
       "bull4hCount": 0,
-      "updatedAt": 1796515262370
+      "updatedAt": 1796515346522
     },
     "BLACKBULL:WTI": {
       "pair": "BLACKBULL:WTI",
@@ -8600,9 +8622,9 @@
       "archetype": "Developing",
       "peakShock": 0.8536929019830577,
       "peakObi": 0,
-      "peakSince": 1796515273369,
-      "bull4hCount": 505,
-      "updatedAt": 1796515262370
+      "peakSince": 1796515350334,
+      "bull4hCount": 506,
+      "updatedAt": 1796515346522
     }
   }
 }
