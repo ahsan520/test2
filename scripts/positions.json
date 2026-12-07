@@ -15,9 +15,9 @@
     "t2": 0.38626,
     "score": 9,
     "spikeScore": 0.0021418208594419542,
-    "exitAlertedAt": null,
+    "exitAlertedAt": 1796634785355,
     "tier1AlertedAt": null,
-    "status": "watching",
+    "status": "exiting",
     "source": "st5_priority_v1",
     "scoreSource": "st5_cross",
     "st5EventId": "ST5-APT-20261207T052500Z",
@@ -28,7 +28,10 @@
       "usdSize": 335.65,
       "qty": 923.62788145,
       "fillPrice": 0.3644,
-      "buyOrderId": "PAPER_ST5_1796622354326"
+      "buyOrderId": "PAPER_ST5_1796622354326",
+      "closedAt": 1796634785356,
+      "exitFillPrice": 0.3651,
+      "staleZeroBalanceStrikes": 0
     },
     "entrySnapshot": {
       "at": 1796622354332,
@@ -61,34 +64,36 @@
     "entryStateAtBuy": "ST5_CROSS_UP",
     "lastPI": {
       "action": "HOLD",
-      "reason": "dynamicPositionRisk 6 below 50 threshold",
-      "fallingKnifeScore": 14,
-      "thesisDrop": -4,
+      "reason": "dynamicPositionRisk 28 below 50 threshold (stale+flat nudge applied, +15)",
+      "fallingKnifeScore": 29,
+      "thesisDrop": 0,
       "confidenceDecay": 0,
-      "exitProbability": 6,
-      "dynamicPositionRisk": 6,
+      "exitProbability": 28,
+      "dynamicPositionRisk": 28,
       "recovery": {
         "recovering": false,
         "sustainedMin": 0
       },
       "breakoutFailed": false,
       "noSnapshotFallback": false,
-      "evaluatedAt": 1796634657291
+      "evaluatedAt": 1796634785355
     },
     "highestPnLSeen": 0.93,
     "lowestPnLSeen": -0.58,
-    "lastR15": 55.3,
+    "lastR15": 50.1,
     "lastProfitIntel": {
-      "action": "HOLD",
-      "reason": "drawdown 0.38% ≥ 0.35% but confirmed momentum weakness not met (1/2) — holding, letting it run",
+      "action": "EXIT",
+      "reason": "Profit Protection Triggered: trailing stop — peak +0.93% fell 0.74% to +0.19% (≥ 0.50% trail)",
       "highestPnLSeen": 0.93,
-      "drawdownFromPeak": 0.38,
-      "tier": "B",
-      "giveBack": 0.35,
-      "evaluatedAt": 1796634657291
+      "drawdownFromPeak": 0.74,
+      "tier": "TRAIL",
+      "giveBack": 0.5,
+      "evaluatedAt": 1796634785355
     },
     "piPartialLevel": 1,
     "piReduceAlertedAt": 1796629987380,
-    "prevPnLPct": 0.55
+    "prevPnLPct": 0.19,
+    "exitPrice": 0.3651,
+    "statusChangedAt": 1796634785355
   }
 }
