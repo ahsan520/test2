@@ -1,17 +1,5 @@
 [
   {
-    "timestamp": "2026-12-17T10:31:09.351Z",
-    "job": "leaderboard-decider",
-    "action": "job_complete"
-  },
-  {
-    "timestamp": "2026-12-17T10:31:11.101Z",
-    "job": "alert-runner",
-    "action": "positions_check",
-    "total": 2,
-    "monitored": 2
-  },
-  {
     "timestamp": "2026-12-17T10:36:00.937Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
@@ -33782,7 +33770,7 @@
     "monitored": 3
   },
   {
-    "timestamp": "2026-12-18T09:26:13.597Z",
+    "timestamp": "2026-12-18T09:26:32.065Z",
     "job": "market-fetcher",
     "action": "fetch_complete",
     "totalPairs": 49,
@@ -33829,7 +33817,7 @@
       {
         "pair": "ETHUSDT",
         "status": "ok",
-        "conv": 4,
+        "conv": 8,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -33857,7 +33845,7 @@
       {
         "pair": "LINKUSDT",
         "status": "ok",
-        "conv": 0,
+        "conv": -1,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -33878,7 +33866,7 @@
       {
         "pair": "SOLUSDT",
         "status": "ok",
-        "conv": -4,
+        "conv": -6,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -33892,7 +33880,7 @@
       {
         "pair": "TAOUSDT",
         "status": "ok",
-        "conv": 0,
+        "conv": -1,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -33913,21 +33901,21 @@
       {
         "pair": "XMRUSDT",
         "status": "ok",
-        "conv": 6,
+        "conv": 4,
         "session": "24/7",
         "assetType": "crypto"
       },
       {
         "pair": "XRPUSDT",
         "status": "ok",
-        "conv": -7,
+        "conv": -5,
         "session": "24/7",
         "assetType": "crypto"
       },
       {
         "pair": "ZECUSDT",
         "status": "ok",
-        "conv": -10,
+        "conv": -11,
         "session": "24/7",
         "assetType": "crypto"
       },
@@ -34152,7 +34140,7 @@
     ]
   },
   {
-    "timestamp": "2026-12-18T09:26:13.657Z",
+    "timestamp": "2026-12-18T09:26:32.162Z",
     "job": "leaderboard-decider",
     "action": "job_start",
     "minScore": 6,
@@ -34168,7 +34156,7 @@
     "dryRun": false
   },
   {
-    "timestamp": "2026-12-18T09:26:13.945Z",
+    "timestamp": "2026-12-18T09:26:32.525Z",
     "job": "leaderboard-decider",
     "action": "market_guard",
     "canBuy": false,
@@ -34180,19 +34168,50 @@
     ]
   },
   {
-    "timestamp": "2026-12-18T09:26:13.957Z",
+    "timestamp": "2026-12-18T09:26:32.541Z",
+    "job": "leaderboard-decider",
+    "action": "alpha_exception_passed",
+    "pair": "ETHUSDT",
+    "passedChecks": [
+      "Volume shock ≥1x",
+      "Whale ≥65",
+      "Score ≥6",
+      "BullConf ≥6",
+      "Buy-intel penalty ≤3",
+      "4H persistence ≥2 cycles",
+      "4H bull bias",
+      "EMA above",
+      "OI confirm",
+      "Positive CVD"
+    ],
+    "rs": 2.24
+  },
+  {
+    "timestamp": "2026-12-18T09:26:32.555Z",
+    "job": "leaderboard-decider",
+    "action": "entry_quality_blocked",
+    "pair": "ETHUSDT",
+    "blockers": [
+      {
+        "code": "TRIGGER_STALE",
+        "reason": "breakout first confirmed 1510 min ago — exceeds absolute 720min sanity ceiling regardless of trend structure"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-18T09:26:32.570Z",
     "job": "leaderboard-decider",
     "action": "buy_cycle_complete",
     "signalsFound": 0,
     "momWatchAlerts": 0
   },
   {
-    "timestamp": "2026-12-18T09:26:13.965Z",
+    "timestamp": "2026-12-18T09:26:32.578Z",
     "job": "leaderboard-decider",
     "action": "job_complete"
   },
   {
-    "timestamp": "2026-12-18T09:26:15.732Z",
+    "timestamp": "2026-12-18T09:26:34.230Z",
     "job": "alert-runner",
     "action": "positions_check",
     "total": 3,
