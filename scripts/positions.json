@@ -15,9 +15,9 @@
     "t2": 0.079288,
     "score": 5,
     "spikeScore": 0.6102901418516608,
-    "exitAlertedAt": null,
+    "exitAlertedAt": 1797722168204,
     "tier1AlertedAt": null,
-    "status": "watching",
+    "status": "exiting",
     "source": "st5_priority_v1",
     "scoreSource": "st5_cross",
     "st5EventId": "ST5-IMX-20261219T183500Z",
@@ -28,7 +28,10 @@
       "usdSize": 223.57,
       "qty": 3000.93582887,
       "fillPrice": 0.0748,
-      "buyOrderId": "PAPER_ST5_1797706264544"
+      "buyOrderId": "PAPER_ST5_1797706264544",
+      "closedAt": 1797722168206,
+      "exitFillPrice": 0.0755,
+      "staleZeroBalanceStrikes": 0
     },
     "entrySnapshot": {
       "at": 1797706264552,
@@ -63,8 +66,8 @@
       "action": "HOLD",
       "reason": "dynamicPositionRisk 0 below 50 threshold",
       "fallingKnifeScore": 0,
-      "thesisDrop": -1,
-      "confidenceDecay": 13,
+      "thesisDrop": -13,
+      "confidenceDecay": 0,
       "exitProbability": 0,
       "dynamicPositionRisk": 0,
       "recovery": {
@@ -73,21 +76,23 @@
       },
       "breakoutFailed": false,
       "noSnapshotFallback": false,
-      "evaluatedAt": 1797721867627
+      "evaluatedAt": 1797722168204
     },
     "highestPnLSeen": 1.6,
     "lowestPnLSeen": -0.4,
-    "lastR15": 67.2,
+    "lastR15": 55.4,
     "lastProfitIntel": {
-      "action": "HOLD",
-      "reason": "drawdown 0.13% below tier A+ give-back 1.50% (regime-widened)",
+      "action": "EXIT",
+      "reason": "Profit Protection Triggered: trailing stop — peak +1.60% fell 0.66% to +0.94% (≥ 0.56% trail)",
       "highestPnLSeen": 1.6,
-      "drawdownFromPeak": 0.13000000000000012,
-      "tier": "A+",
-      "giveBack": 1.5,
-      "evaluatedAt": 1797721867627
+      "drawdownFromPeak": 0.6600000000000001,
+      "tier": "TRAIL",
+      "giveBack": 0.5599999999999999,
+      "evaluatedAt": 1797722168204
     },
     "piPartialLevel": 2,
-    "prevPnLPct": 1.47
+    "prevPnLPct": 0.94,
+    "exitPrice": 0.0755,
+    "statusChangedAt": 1797722168204
   }
 }
